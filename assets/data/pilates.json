@@ -1,0 +1,442 @@
+[
+  {
+    "id": "pilates-1",
+    "title": "Pilates Fondamentaux",
+    "focus": "Core",
+    "level": "Débutant",
+    "duration": 30,
+    "thumbnail": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Apprenez les bases du Pilates avec cette séance fondamentale. Maîtrisez les principes essentiels : respiration, alignement et engagement du centre.",
+    "instructor": {
+      "name": "Julie Moreau",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop",
+      "bio": "Instructrice Pilates certifiée STOTT, spécialiste en réhabilitation"
+    },
+    "benefits": [
+      "Renforce le centre du corps",
+      "Améliore la posture",
+      "Développe la conscience corporelle",
+      "Prévient les douleurs lombaires"
+    ],
+    "equipment": ["Tapis de Pilates"]
+  },
+  {
+    "id": "pilates-2",
+    "title": "Pilates pour les Abdos",
+    "focus": "Abdominaux",
+    "level": "Intermédiaire",
+    "duration": 25,
+    "thumbnail": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Une séance ciblée pour sculpter et renforcer la sangle abdominale. Des exercices variés pour des abdos en béton.",
+    "instructor": {
+      "name": "Claire Dupont",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&h=150&fit=crop",
+      "bio": "Coach fitness et instructrice Pilates, 8 ans d'expérience"
+    },
+    "benefits": [
+      "Renforce les abdominaux profonds",
+      "Affine la taille",
+      "Améliore la stabilité du tronc",
+      "Soutient le dos"
+    ],
+    "equipment": ["Tapis de Pilates"]
+  },
+  {
+    "id": "pilates-3",
+    "title": "Pilates Dos Fort",
+    "focus": "Dos",
+    "level": "Tous niveaux",
+    "duration": 35,
+    "thumbnail": "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Renforcez votre dos et prévenez les douleurs avec cette séance spécialisée. Des exercices doux mais efficaces pour une colonne en santé.",
+    "instructor": {
+      "name": "Julie Moreau",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop",
+      "bio": "Instructrice Pilates certifiée STOTT, spécialiste en réhabilitation"
+    },
+    "benefits": [
+      "Soulage les tensions dorsales",
+      "Renforce les muscles du dos",
+      "Améliore la mobilité vertébrale",
+      "Prévient les blessures"
+    ],
+    "equipment": ["Tapis de Pilates", "Petit ballon (optionnel)"]
+  },
+  {
+    "id": "pilates-4",
+    "title": "Pilates Jambes et Fessiers",
+    "focus": "Bas du corps",
+    "level": "Intermédiaire",
+    "duration": 40,
+    "thumbnail": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Sculptez vos jambes et tonifiez vos fessiers avec cette séance dynamique. Des exercices ciblés pour le bas du corps.",
+    "instructor": {
+      "name": "Claire Dupont",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&h=150&fit=crop",
+      "bio": "Coach fitness et instructrice Pilates, 8 ans d'expérience"
+    },
+    "benefits": [
+      "Tonifie les fessiers",
+      "Affine les cuisses",
+      "Renforce les mollets",
+      "Améliore la circulation"
+    ],
+    "equipment": ["Tapis de Pilates", "Élastique"]
+  },
+  {
+    "id": "pilates-5",
+    "title": "Pilates avec Ballon",
+    "focus": "Full Body",
+    "level": "Intermédiaire",
+    "duration": 45,
+    "thumbnail": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Ajoutez un défi à votre pratique avec le ballon suisse. Des exercices instables pour solliciter les muscles stabilisateurs.",
+    "instructor": {
+      "name": "Antoine Legrand",
+      "avatar": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=150&h=150&fit=crop",
+      "bio": "Kinésithérapeute et instructeur Pilates, expert en rééducation"
+    },
+    "benefits": [
+      "Améliore l'équilibre",
+      "Renforce les stabilisateurs",
+      "Travaille en profondeur",
+      "Varie les exercices classiques"
+    ],
+    "equipment": ["Tapis de Pilates", "Ballon suisse"]
+  },
+  {
+    "id": "pilates-6",
+    "title": "Pilates Reformer au Sol",
+    "focus": "Full Body",
+    "level": "Avancé",
+    "duration": 50,
+    "thumbnail": "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Reproduisez les exercices du Reformer avec des accessoires. Une séance complète inspirée du Pilates sur machine.",
+    "instructor": {
+      "name": "Julie Moreau",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop",
+      "bio": "Instructrice Pilates certifiée STOTT, spécialiste en réhabilitation"
+    },
+    "benefits": [
+      "Travail complet du corps",
+      "Résistance progressive",
+      "Renforce en longueur",
+      "Améliore la coordination"
+    ],
+    "equipment": ["Tapis de Pilates", "Élastique", "Cercle magique"]
+  },
+  {
+    "id": "pilates-7",
+    "title": "Pilates Express 15 min",
+    "focus": "Core",
+    "level": "Tous niveaux",
+    "duration": 15,
+    "thumbnail": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Une séance courte mais intense pour les journées chargées. Maximisez vos résultats en un minimum de temps.",
+    "instructor": {
+      "name": "Claire Dupont",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&h=150&fit=crop",
+      "bio": "Coach fitness et instructrice Pilates, 8 ans d'expérience"
+    },
+    "benefits": [
+      "Efficace et rapide",
+      "Idéal pour les débutants",
+      "Maintient la pratique",
+      "Boost d'énergie"
+    ],
+    "equipment": ["Tapis de Pilates"]
+  },
+  {
+    "id": "pilates-8",
+    "title": "Pilates Posture Parfaite",
+    "focus": "Posture",
+    "level": "Débutant",
+    "duration": 30,
+    "thumbnail": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Corrigez votre posture avec le Pilates. Des exercices spécifiques pour redresser le dos et aligner le corps.",
+    "instructor": {
+      "name": "Antoine Legrand",
+      "avatar": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=150&h=150&fit=crop",
+      "bio": "Kinésithérapeute et instructeur Pilates, expert en rééducation"
+    },
+    "benefits": [
+      "Corrige les déséquilibres",
+      "Renforce les muscles posturaux",
+      "Réduit les tensions",
+      "Améliore l'apparence"
+    ],
+    "equipment": ["Tapis de Pilates", "Rouleau mousse"]
+  },
+  {
+    "id": "pilates-9",
+    "title": "Pilates Bras Toniques",
+    "focus": "Haut du corps",
+    "level": "Intermédiaire",
+    "duration": 25,
+    "thumbnail": "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Tonifiez vos bras et vos épaules avec cette séance ciblée. Des exercices sans poids pour des bras fins et galbés.",
+    "instructor": {
+      "name": "Claire Dupont",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&h=150&fit=crop",
+      "bio": "Coach fitness et instructrice Pilates, 8 ans d'expérience"
+    },
+    "benefits": [
+      "Tonifie les bras",
+      "Renforce les épaules",
+      "Sculpte le haut du dos",
+      "Améliore l'endurance"
+    ],
+    "equipment": ["Tapis de Pilates", "Petits haltères (optionnel)"]
+  },
+  {
+    "id": "pilates-10",
+    "title": "Pilates Stretch & Relax",
+    "focus": "Étirement",
+    "level": "Tous niveaux",
+    "duration": 35,
+    "thumbnail": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Une séance douce combinant Pilates et étirements profonds. Parfaite pour la récupération et la détente.",
+    "instructor": {
+      "name": "Julie Moreau",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop",
+      "bio": "Instructrice Pilates certifiée STOTT, spécialiste en réhabilitation"
+    },
+    "benefits": [
+      "Améliore la souplesse",
+      "Détend les muscles",
+      "Favorise la récupération",
+      "Réduit le stress"
+    ],
+    "equipment": ["Tapis de Pilates", "Sangle"]
+  },
+  {
+    "id": "pilates-11",
+    "title": "Pilates Cardio Burn",
+    "focus": "Cardio",
+    "level": "Avancé",
+    "duration": 45,
+    "thumbnail": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Associez Pilates et cardio pour une séance brûle-calories. Des enchaînements dynamiques pour booster votre métabolisme.",
+    "instructor": {
+      "name": "Claire Dupont",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&h=150&fit=crop",
+      "bio": "Coach fitness et instructrice Pilates, 8 ans d'expérience"
+    },
+    "benefits": [
+      "Brûle des calories",
+      "Améliore l'endurance",
+      "Tonifie tout le corps",
+      "Booste le métabolisme"
+    ],
+    "equipment": ["Tapis de Pilates", "Serviette"]
+  },
+  {
+    "id": "pilates-12",
+    "title": "Pilates Prénatal",
+    "focus": "Prénatal",
+    "level": "Tous niveaux",
+    "duration": 30,
+    "thumbnail": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Une séance adaptée aux futures mamans. Renforcez votre corps en douceur pour une grossesse sereine.",
+    "instructor": {
+      "name": "Julie Moreau",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop",
+      "bio": "Instructrice Pilates certifiée STOTT, spécialiste en réhabilitation"
+    },
+    "benefits": [
+      "Soutient le dos pendant la grossesse",
+      "Renforce le plancher pelvien",
+      "Prépare à l'accouchement",
+      "Réduit les inconforts"
+    ],
+    "equipment": ["Tapis de Pilates", "Coussin", "Petit ballon"]
+  },
+  {
+    "id": "pilates-13",
+    "title": "Pilates Post-Partum",
+    "focus": "Récupération",
+    "level": "Débutant",
+    "duration": 25,
+    "thumbnail": "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Retrouvez votre corps après l'accouchement avec des exercices adaptés. Reconstruction douce et progressive.",
+    "instructor": {
+      "name": "Julie Moreau",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop",
+      "bio": "Instructrice Pilates certifiée STOTT, spécialiste en réhabilitation"
+    },
+    "benefits": [
+      "Reconstruction des abdos",
+      "Réhabilitation du périnée",
+      "Retrouver l'énergie",
+      "Adaptation au nouveau rythme"
+    ],
+    "equipment": ["Tapis de Pilates"]
+  },
+  {
+    "id": "pilates-14",
+    "title": "Pilates avec Cercle Magique",
+    "focus": "Full Body",
+    "level": "Intermédiaire",
+    "duration": 40,
+    "thumbnail": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Intensifiez votre pratique avec le cercle magique. Un accessoire polyvalent pour un travail musculaire complet.",
+    "instructor": {
+      "name": "Antoine Legrand",
+      "avatar": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=150&h=150&fit=crop",
+      "bio": "Kinésithérapeute et instructeur Pilates, expert en rééducation"
+    },
+    "benefits": [
+      "Résistance supplémentaire",
+      "Cible les muscles profonds",
+      "Améliore la coordination",
+      "Varie les exercices"
+    ],
+    "equipment": ["Tapis de Pilates", "Cercle magique"]
+  },
+  {
+    "id": "pilates-15",
+    "title": "Pilates pour Coureurs",
+    "focus": "Sportif",
+    "level": "Intermédiaire",
+    "duration": 35,
+    "thumbnail": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Une séance complémentaire pour les coureurs. Renforcez, étirez et prévenez les blessures liées à la course.",
+    "instructor": {
+      "name": "Antoine Legrand",
+      "avatar": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=150&h=150&fit=crop",
+      "bio": "Kinésithérapeute et instructeur Pilates, expert en rééducation"
+    },
+    "benefits": [
+      "Prévient les blessures",
+      "Améliore la foulée",
+      "Renforce les stabilisateurs",
+      "Accélère la récupération"
+    ],
+    "equipment": ["Tapis de Pilates", "Rouleau mousse"]
+  },
+  {
+    "id": "pilates-16",
+    "title": "Pilates Soirée Détente",
+    "focus": "Relaxation",
+    "level": "Tous niveaux",
+    "duration": 30,
+    "thumbnail": "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Terminez la journée en douceur avec cette séance relaxante. Des mouvements lents et fluides pour décompresser.",
+    "instructor": {
+      "name": "Julie Moreau",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop",
+      "bio": "Instructrice Pilates certifiée STOTT, spécialiste en réhabilitation"
+    },
+    "benefits": [
+      "Évacue le stress",
+      "Prépare au sommeil",
+      "Détend les muscles",
+      "Calme le mental"
+    ],
+    "equipment": ["Tapis de Pilates", "Couverture"]
+  },
+  {
+    "id": "pilates-17",
+    "title": "Pilates Challenge 30 Jours",
+    "focus": "Full Body",
+    "level": "Tous niveaux",
+    "duration": 20,
+    "thumbnail": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Jour 1 de votre challenge Pilates ! Une séance quotidienne pour transformer votre corps en 30 jours.",
+    "instructor": {
+      "name": "Claire Dupont",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&h=150&fit=crop",
+      "bio": "Coach fitness et instructrice Pilates, 8 ans d'expérience"
+    },
+    "benefits": [
+      "Progression quotidienne",
+      "Résultats visibles",
+      "Habitude de pratique",
+      "Transformation complète"
+    ],
+    "equipment": ["Tapis de Pilates"]
+  },
+  {
+    "id": "pilates-18",
+    "title": "Pilates Senior",
+    "focus": "Adapté",
+    "level": "Débutant",
+    "duration": 25,
+    "thumbnail": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Une séance adaptée aux seniors. Des mouvements doux pour maintenir la mobilité et la force.",
+    "instructor": {
+      "name": "Antoine Legrand",
+      "avatar": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=150&h=150&fit=crop",
+      "bio": "Kinésithérapeute et instructeur Pilates, expert en rééducation"
+    },
+    "benefits": [
+      "Maintient la mobilité",
+      "Renforce en douceur",
+      "Prévient les chutes",
+      "Améliore l'équilibre"
+    ],
+    "equipment": ["Tapis de Pilates", "Chaise (support)"]
+  },
+  {
+    "id": "pilates-19",
+    "title": "Pilates Desk Workers",
+    "focus": "Bureau",
+    "level": "Débutant",
+    "duration": 20,
+    "thumbnail": "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Contrebalancez les effets du travail de bureau. Des exercices pour soulager le cou, les épaules et le bas du dos.",
+    "instructor": {
+      "name": "Julie Moreau",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop",
+      "bio": "Instructrice Pilates certifiée STOTT, spécialiste en réhabilitation"
+    },
+    "benefits": [
+      "Soulage les tensions du bureau",
+      "Corrige la posture assise",
+      "Prévient les TMS",
+      "Réactive le corps"
+    ],
+    "equipment": ["Tapis de Pilates"]
+  },
+  {
+    "id": "pilates-20",
+    "title": "Pilates Avancé Intensif",
+    "focus": "Full Body",
+    "level": "Avancé",
+    "duration": 60,
+    "thumbnail": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/K56Z12XNQ5c",
+    "description": "Pour les pratiquants confirmés ! Une séance complète et intense qui repousse vos limites.",
+    "instructor": {
+      "name": "Antoine Legrand",
+      "avatar": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=150&h=150&fit=crop",
+      "bio": "Kinésithérapeute et instructeur Pilates, expert en rééducation"
+    },
+    "benefits": [
+      "Défi physique",
+      "Maîtrise des exercices avancés",
+      "Force et contrôle",
+      "Transformation du corps"
+    ],
+    "equipment": ["Tapis de Pilates", "Tous accessoires"]
+  }
+]

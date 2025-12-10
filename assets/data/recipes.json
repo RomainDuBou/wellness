@@ -1,0 +1,1009 @@
+[
+  {
+    "id": "recipe-1",
+    "title": "Buddha Bowl Protéiné",
+    "category": "Déjeuner",
+    "diet": "Végétarien",
+    "prepTime": 20,
+    "cookTime": 25,
+    "servings": 2,
+    "calories": 485,
+    "thumbnail": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Un bowl équilibré et coloré rempli de légumes, quinoa et pois chiches. Parfait pour un déjeuner nourrissant et énergisant.",
+    "ingredients": [
+      "150g de quinoa",
+      "1 boîte de pois chiches",
+      "1 patate douce",
+      "100g de chou kale",
+      "1 avocat",
+      "50g de betterave cuite",
+      "2 cuillères de houmous",
+      "Graines de sésame",
+      "Sauce tahini",
+      "Huile d'olive",
+      "Sel et poivre"
+    ],
+    "instructions": [
+      "Préchauffer le four à 200°C.",
+      "Couper la patate douce en cubes et les rôtir au four pendant 25 minutes avec un filet d'huile d'olive.",
+      "Cuire le quinoa selon les instructions du paquet.",
+      "Égoutter et rincer les pois chiches, les assaisonner et les faire griller légèrement à la poêle.",
+      "Masser le chou kale avec un peu d'huile d'olive et de sel.",
+      "Couper l'avocat et la betterave en tranches.",
+      "Assembler le bowl : disposer le quinoa au fond, puis ajouter tous les légumes en sections.",
+      "Garnir de houmous, graines de sésame et arroser de sauce tahini."
+    ],
+    "nutrition": {
+      "protein": 18,
+      "carbs": 62,
+      "fat": 19,
+      "fiber": 14
+    }
+  },
+  {
+    "id": "recipe-2",
+    "title": "Smoothie Bowl Açaï",
+    "category": "Petit-déjeuner",
+    "diet": "Vegan",
+    "prepTime": 10,
+    "cookTime": 0,
+    "servings": 1,
+    "calories": 320,
+    "thumbnail": "https://images.unsplash.com/photo-1590301157890-4810ed352733?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Un smoothie bowl riche en antioxydants avec de l'açaï, des fruits frais et du granola croustillant.",
+    "ingredients": [
+      "100g de purée d'açaï surgelée",
+      "1 banane congelée",
+      "100ml de lait d'amande",
+      "50g de myrtilles",
+      "50g de framboises",
+      "30g de granola",
+      "1 cuillère de beurre d'amande",
+      "Copeaux de noix de coco",
+      "Graines de chia",
+      "Miel ou sirop d'érable"
+    ],
+    "instructions": [
+      "Sortir la purée d'açaï du congélateur 5 minutes avant utilisation.",
+      "Dans un blender, mixer l'açaï, la banane congelée et le lait d'amande jusqu'à obtenir une texture épaisse.",
+      "Verser dans un bol.",
+      "Disposer harmonieusement les myrtilles, framboises et granola sur le dessus.",
+      "Ajouter une cuillère de beurre d'amande, les copeaux de coco et les graines de chia.",
+      "Terminer avec un filet de miel ou sirop d'érable."
+    ],
+    "nutrition": {
+      "protein": 8,
+      "carbs": 52,
+      "fat": 12,
+      "fiber": 10
+    }
+  },
+  {
+    "id": "recipe-3",
+    "title": "Saumon Grillé aux Légumes",
+    "category": "Dîner",
+    "diet": null,
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 2,
+    "calories": 420,
+    "thumbnail": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Pavés de saumon grillés accompagnés d'une poêlée de légumes de saison. Un repas riche en oméga-3.",
+    "ingredients": [
+      "2 pavés de saumon (150g chacun)",
+      "1 courgette",
+      "1 poivron rouge",
+      "200g de brocoli",
+      "2 gousses d'ail",
+      "Jus d'un citron",
+      "Herbes de Provence",
+      "Huile d'olive",
+      "Sel et poivre"
+    ],
+    "instructions": [
+      "Préchauffer le four à 180°C.",
+      "Disposer les pavés de saumon sur une plaque. Les arroser de jus de citron et d'huile d'olive, assaisonner avec les herbes de Provence, sel et poivre.",
+      "Enfourner le saumon pour 15-18 minutes.",
+      "Pendant ce temps, couper la courgette et le poivron en dés, séparer le brocoli en fleurettes.",
+      "Faire chauffer une poêle avec de l'huile d'olive, ajouter l'ail émincé.",
+      "Faire sauter les légumes à feu vif pendant 8-10 minutes, en gardant une texture croquante.",
+      "Servir le saumon sur un lit de légumes."
+    ],
+    "nutrition": {
+      "protein": 35,
+      "carbs": 12,
+      "fat": 26,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "recipe-4",
+    "title": "Porridge aux Fruits Rouges",
+    "category": "Petit-déjeuner",
+    "diet": "Végétarien",
+    "prepTime": 5,
+    "cookTime": 10,
+    "servings": 1,
+    "calories": 350,
+    "thumbnail": "https://images.unsplash.com/photo-1517673400267-0251440c45dc?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Un porridge crémeux aux flocons d'avoine, garni de fruits rouges et de noix. Un petit-déjeuner réconfortant et nutritif.",
+    "ingredients": [
+      "50g de flocons d'avoine",
+      "200ml de lait (ou lait végétal)",
+      "100ml d'eau",
+      "1 cuillère de miel",
+      "50g de framboises",
+      "50g de myrtilles",
+      "30g de noix concassées",
+      "1 cuillère de graines de lin",
+      "Cannelle"
+    ],
+    "instructions": [
+      "Dans une casserole, verser les flocons d'avoine, le lait et l'eau.",
+      "Porter à ébullition en remuant constamment.",
+      "Réduire le feu et laisser cuire 5-7 minutes jusqu'à consistance crémeuse.",
+      "Ajouter la cannelle et le miel, mélanger.",
+      "Verser dans un bol et garnir de framboises, myrtilles, noix concassées et graines de lin.",
+      "Servir immédiatement."
+    ],
+    "nutrition": {
+      "protein": 12,
+      "carbs": 48,
+      "fat": 14,
+      "fiber": 8
+    }
+  },
+  {
+    "id": "recipe-5",
+    "title": "Salade de Quinoa Méditerranéenne",
+    "category": "Déjeuner",
+    "diet": "Vegan",
+    "prepTime": 20,
+    "cookTime": 15,
+    "servings": 4,
+    "calories": 380,
+    "thumbnail": "https://images.unsplash.com/photo-1505576399279-565b52d4ac71?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Une salade fraîche et colorée aux saveurs méditerranéennes. Idéale pour un repas léger et plein de saveurs.",
+    "ingredients": [
+      "200g de quinoa",
+      "1 concombre",
+      "200g de tomates cerises",
+      "100g d'olives noires",
+      "1 oignon rouge",
+      "100g de feta (optionnel)",
+      "Persil frais",
+      "Menthe fraîche",
+      "4 cuillères d'huile d'olive",
+      "2 cuillères de jus de citron",
+      "Sel et poivre"
+    ],
+    "instructions": [
+      "Cuire le quinoa selon les instructions, puis le laisser refroidir.",
+      "Couper le concombre en dés, les tomates cerises en deux, et émincer l'oignon rouge.",
+      "Dans un grand saladier, mélanger le quinoa refroidi avec les légumes et les olives.",
+      "Ciseler le persil et la menthe, les ajouter au mélange.",
+      "Préparer la vinaigrette en mélangeant l'huile d'olive, le jus de citron, sel et poivre.",
+      "Verser la vinaigrette sur la salade et mélanger.",
+      "Émietter la feta sur le dessus si désiré."
+    ],
+    "nutrition": {
+      "protein": 11,
+      "carbs": 45,
+      "fat": 16,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "recipe-6",
+    "title": "Curry de Légumes au Lait de Coco",
+    "category": "Dîner",
+    "diet": "Vegan",
+    "prepTime": 15,
+    "cookTime": 25,
+    "servings": 4,
+    "calories": 340,
+    "thumbnail": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Un curry végétarien onctueux et parfumé au lait de coco. Réconfortant et plein de saveurs exotiques.",
+    "ingredients": [
+      "400ml de lait de coco",
+      "200g de pois chiches",
+      "1 patate douce",
+      "200g d'épinards",
+      "1 oignon",
+      "3 gousses d'ail",
+      "1 morceau de gingembre frais",
+      "2 cuillères de pâte de curry",
+      "1 cuillère de curcuma",
+      "Coriandre fraîche",
+      "Riz basmati"
+    ],
+    "instructions": [
+      "Couper la patate douce en cubes, émincer l'oignon et l'ail, râper le gingembre.",
+      "Dans une grande casserole, faire revenir l'oignon dans un peu d'huile.",
+      "Ajouter l'ail, le gingembre et la pâte de curry. Faire revenir 2 minutes.",
+      "Ajouter la patate douce et le curcuma, mélanger.",
+      "Verser le lait de coco et porter à ébullition.",
+      "Réduire le feu et laisser mijoter 15 minutes jusqu'à ce que la patate douce soit tendre.",
+      "Ajouter les pois chiches égouttés et les épinards, cuire encore 5 minutes.",
+      "Servir sur du riz basmati, garni de coriandre fraîche."
+    ],
+    "nutrition": {
+      "protein": 10,
+      "carbs": 38,
+      "fat": 18,
+      "fiber": 7
+    }
+  },
+  {
+    "id": "recipe-7",
+    "title": "Overnight Oats Mango Coco",
+    "category": "Petit-déjeuner",
+    "diet": "Vegan",
+    "prepTime": 10,
+    "cookTime": 0,
+    "servings": 1,
+    "calories": 380,
+    "thumbnail": "https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Des flocons d'avoine préparés la veille avec une touche tropicale de mangue et noix de coco.",
+    "ingredients": [
+      "50g de flocons d'avoine",
+      "150ml de lait de coco",
+      "1 yaourt nature (125g)",
+      "1 mangue mûre",
+      "2 cuillères de copeaux de noix de coco",
+      "1 cuillère de graines de chia",
+      "1 cuillère de sirop d'agave",
+      "Quelques feuilles de menthe"
+    ],
+    "instructions": [
+      "Dans un bocal ou un bol, mélanger les flocons d'avoine, le lait de coco, le yaourt et les graines de chia.",
+      "Ajouter le sirop d'agave et bien mélanger.",
+      "Couvrir et placer au réfrigérateur toute la nuit (minimum 6 heures).",
+      "Le matin, couper la mangue en cubes.",
+      "Garnir les overnight oats avec la mangue et les copeaux de coco.",
+      "Décorer avec quelques feuilles de menthe."
+    ],
+    "nutrition": {
+      "protein": 10,
+      "carbs": 58,
+      "fat": 14,
+      "fiber": 7
+    }
+  },
+  {
+    "id": "recipe-8",
+    "title": "Wrap Poulet Avocat",
+    "category": "Déjeuner",
+    "diet": null,
+    "prepTime": 15,
+    "cookTime": 10,
+    "servings": 2,
+    "calories": 450,
+    "thumbnail": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Des wraps frais et savoureux avec du poulet grillé, avocat crémeux et légumes croquants.",
+    "ingredients": [
+      "2 tortillas complètes",
+      "200g de blanc de poulet",
+      "1 avocat",
+      "100g de tomates",
+      "50g de salade mélangée",
+      "50g de maïs",
+      "Yaourt grec",
+      "Jus de citron vert",
+      "Paprika fumé",
+      "Sel et poivre"
+    ],
+    "instructions": [
+      "Assaisonner le poulet avec le paprika fumé, sel et poivre. Le griller à la poêle pendant 5 minutes de chaque côté.",
+      "Laisser reposer puis émincer le poulet en lamelles.",
+      "Écraser l'avocat avec le jus de citron vert.",
+      "Couper les tomates en dés.",
+      "Réchauffer légèrement les tortillas.",
+      "Tartiner chaque tortilla avec le yaourt grec et la purée d'avocat.",
+      "Ajouter la salade, le poulet, les tomates et le maïs.",
+      "Rouler fermement en repliant les côtés."
+    ],
+    "nutrition": {
+      "protein": 32,
+      "carbs": 35,
+      "fat": 20,
+      "fiber": 8
+    }
+  },
+  {
+    "id": "recipe-9",
+    "title": "Soupe Miso aux Légumes",
+    "category": "Dîner",
+    "diet": "Vegan",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 4,
+    "calories": 120,
+    "thumbnail": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Une soupe miso réconfortante avec du tofu soyeux et des légumes. Légère et pleine de saveurs umami.",
+    "ingredients": [
+      "1L d'eau",
+      "3 cuillères de pâte miso",
+      "200g de tofu soyeux",
+      "100g de champignons shiitake",
+      "2 oignons verts",
+      "50g d'algue wakame séchée",
+      "100g de pak choï",
+      "1 cuillère de sauce soja",
+      "1 cuillère de mirin",
+      "Graines de sésame"
+    ],
+    "instructions": [
+      "Faire tremper l'algue wakame dans de l'eau tiède pendant 5 minutes, puis égoutter.",
+      "Porter l'eau à ébullition, puis réduire à feu doux.",
+      "Ajouter les champignons émincés et le pak choï coupé. Cuire 5 minutes.",
+      "Dans un petit bol, délayer la pâte miso avec un peu de bouillon chaud.",
+      "Retirer la casserole du feu et incorporer le miso dilué.",
+      "Couper le tofu en cubes et l'ajouter délicatement.",
+      "Ajouter l'algue wakame, la sauce soja et le mirin.",
+      "Servir garni d'oignons verts émincés et de graines de sésame."
+    ],
+    "nutrition": {
+      "protein": 8,
+      "carbs": 12,
+      "fat": 5,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "recipe-10",
+    "title": "Energy Balls Dattes Cacao",
+    "category": "Snack",
+    "diet": "Vegan",
+    "prepTime": 15,
+    "cookTime": 0,
+    "servings": 12,
+    "calories": 95,
+    "thumbnail": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Des boules d'énergie healthy sans cuisson. Parfaites pour un en-cas avant ou après le sport.",
+    "ingredients": [
+      "200g de dattes Medjool dénoyautées",
+      "100g de flocons d'avoine",
+      "50g de poudre de cacao",
+      "60g de beurre d'amande",
+      "2 cuillères de sirop d'érable",
+      "1 cuillère d'extrait de vanille",
+      "Pincée de sel",
+      "Noix de coco râpée (pour enrober)"
+    ],
+    "instructions": [
+      "Placer les dattes dans un robot culinaire et mixer jusqu'à obtenir une pâte.",
+      "Ajouter les flocons d'avoine, le cacao, le beurre d'amande, le sirop d'érable, la vanille et le sel.",
+      "Mixer jusqu'à ce que le mélange soit homogène et collant.",
+      "Former des boules avec vos mains (environ 1 cuillère à soupe par boule).",
+      "Rouler chaque boule dans la noix de coco râpée.",
+      "Placer au réfrigérateur pendant au moins 30 minutes.",
+      "Conserver au frais jusqu'à 2 semaines."
+    ],
+    "nutrition": {
+      "protein": 2,
+      "carbs": 14,
+      "fat": 4,
+      "fiber": 2
+    }
+  },
+  {
+    "id": "recipe-11",
+    "title": "Bowl Poké Saumon",
+    "category": "Déjeuner",
+    "diet": null,
+    "prepTime": 20,
+    "cookTime": 15,
+    "servings": 2,
+    "calories": 520,
+    "thumbnail": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Un poké bowl frais et coloré avec du saumon mariné, riz à sushi et légumes croquants.",
+    "ingredients": [
+      "300g de saumon frais sushi",
+      "200g de riz à sushi",
+      "1 avocat",
+      "1 concombre",
+      "100g d'edamames",
+      "50g de chou rouge",
+      "3 cuillères de sauce soja",
+      "1 cuillère d'huile de sésame",
+      "1 cuillère de mirin",
+      "Graines de sésame",
+      "Gingembre mariné"
+    ],
+    "instructions": [
+      "Cuire le riz à sushi selon les instructions et le laisser refroidir.",
+      "Couper le saumon en cubes et le mariner dans la sauce soja, l'huile de sésame et le mirin pendant 10 minutes.",
+      "Couper l'avocat et le concombre en tranches fines.",
+      "Émincer finement le chou rouge.",
+      "Assembler le bowl : placer le riz au fond, puis disposer harmonieusement le saumon mariné, l'avocat, le concombre, le chou rouge et les edamames.",
+      "Saupoudrer de graines de sésame et accompagner de gingembre mariné."
+    ],
+    "nutrition": {
+      "protein": 32,
+      "carbs": 55,
+      "fat": 22,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "recipe-12",
+    "title": "Green Smoothie Détox",
+    "category": "Boisson",
+    "diet": "Vegan",
+    "prepTime": 5,
+    "cookTime": 0,
+    "servings": 1,
+    "calories": 180,
+    "thumbnail": "https://images.unsplash.com/photo-1610970881699-44a5587cabec?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Un smoothie vert énergisant pour commencer la journée ou après le sport. Plein de vitamines et minéraux.",
+    "ingredients": [
+      "1 banane",
+      "1 poignée d'épinards frais",
+      "1/2 concombre",
+      "1 pomme verte",
+      "1 morceau de gingembre frais",
+      "Jus d'un demi-citron",
+      "200ml d'eau de coco",
+      "1 cuillère de spiruline (optionnel)",
+      "Glaçons"
+    ],
+    "instructions": [
+      "Laver et préparer tous les ingrédients.",
+      "Couper la banane, le concombre et la pomme en morceaux.",
+      "Peler le gingembre.",
+      "Mettre tous les ingrédients dans un blender.",
+      "Mixer jusqu'à obtenir une consistance lisse.",
+      "Ajouter des glaçons si désiré et mixer à nouveau.",
+      "Servir immédiatement."
+    ],
+    "nutrition": {
+      "protein": 4,
+      "carbs": 38,
+      "fat": 1,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "recipe-13",
+    "title": "Toasts Avocat Œuf Poché",
+    "category": "Petit-déjeuner",
+    "diet": "Végétarien",
+    "prepTime": 10,
+    "cookTime": 10,
+    "servings": 2,
+    "calories": 380,
+    "thumbnail": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Le classique toast à l'avocat avec un œuf poché parfait. Simple, délicieux et nourrissant.",
+    "ingredients": [
+      "2 tranches de pain complet",
+      "1 avocat mûr",
+      "2 œufs",
+      "Jus d'un demi-citron",
+      "Flocons de piment",
+      "Graines de sésame",
+      "Sel et poivre",
+      "Vinaigre blanc (pour pocher)",
+      "Ciboulette fraîche"
+    ],
+    "instructions": [
+      "Faire griller les tranches de pain.",
+      "Écraser l'avocat avec le jus de citron, sel et poivre.",
+      "Porter une casserole d'eau à frémissement avec un filet de vinaigre.",
+      "Créer un tourbillon dans l'eau et y casser délicatement un œuf. Pocher pendant 3 minutes.",
+      "Retirer l'œuf avec une écumoire et égoutter sur du papier absorbant. Répéter pour le deuxième œuf.",
+      "Tartiner les toasts avec la purée d'avocat.",
+      "Déposer un œuf poché sur chaque toast.",
+      "Saupoudrer de flocons de piment, graines de sésame et ciboulette ciselée."
+    ],
+    "nutrition": {
+      "protein": 16,
+      "carbs": 30,
+      "fat": 22,
+      "fiber": 8
+    }
+  },
+  {
+    "id": "recipe-14",
+    "title": "Salade César Healthy",
+    "category": "Déjeuner",
+    "diet": null,
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 2,
+    "calories": 380,
+    "thumbnail": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Une version légère de la célèbre salade César avec une sauce au yaourt grec.",
+    "ingredients": [
+      "1 laitue romaine",
+      "200g de blanc de poulet",
+      "50g de parmesan",
+      "2 tranches de pain complet",
+      "100g de yaourt grec",
+      "1 gousse d'ail",
+      "1 cuillère d'huile d'olive",
+      "1 cuillère de jus de citron",
+      "1 cuillère de moutarde",
+      "Sel et poivre"
+    ],
+    "instructions": [
+      "Griller le poulet assaisonné à la poêle, puis le trancher.",
+      "Couper le pain en cubes et les faire dorer au four ou à la poêle pour faire des croûtons.",
+      "Laver et couper la romaine en morceaux.",
+      "Préparer la sauce : mixer le yaourt grec, l'ail, l'huile d'olive, le jus de citron, la moutarde, sel et poivre.",
+      "Dans un saladier, mélanger la romaine avec la sauce.",
+      "Ajouter le poulet tranché et les croûtons.",
+      "Parsemer de copeaux de parmesan.",
+      "Servir immédiatement."
+    ],
+    "nutrition": {
+      "protein": 30,
+      "carbs": 22,
+      "fat": 18,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "recipe-15",
+    "title": "Pancakes Protéinés Banane",
+    "category": "Petit-déjeuner",
+    "diet": "Végétarien",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 2,
+    "calories": 340,
+    "thumbnail": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Des pancakes moelleux et riches en protéines, naturellement sucrés à la banane. Parfaits pour les sportifs.",
+    "ingredients": [
+      "2 bananes mûres",
+      "3 œufs",
+      "50g de flocons d'avoine",
+      "1 scoop de protéine en poudre (vanille)",
+      "1 cuillère de cannelle",
+      "1 cuillère de levure chimique",
+      "Myrtilles fraîches",
+      "Sirop d'érable",
+      "Beurre de cacahuète"
+    ],
+    "instructions": [
+      "Écraser les bananes dans un bol.",
+      "Ajouter les œufs et bien mélanger.",
+      "Incorporer les flocons d'avoine, la protéine en poudre, la cannelle et la levure.",
+      "Laisser reposer 5 minutes.",
+      "Faire chauffer une poêle antiadhésive à feu moyen.",
+      "Verser des petites louches de pâte et cuire 2-3 minutes de chaque côté.",
+      "Empiler les pancakes et garnir de myrtilles, beurre de cacahuète et sirop d'érable."
+    ],
+    "nutrition": {
+      "protein": 24,
+      "carbs": 42,
+      "fat": 10,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "recipe-16",
+    "title": "Curry Lentilles Corail",
+    "category": "Dîner",
+    "diet": "Vegan",
+    "prepTime": 10,
+    "cookTime": 25,
+    "servings": 4,
+    "calories": 320,
+    "thumbnail": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Un dal de lentilles corail crémeux et épicé. Comfort food végétarien par excellence.",
+    "ingredients": [
+      "250g de lentilles corail",
+      "400ml de lait de coco",
+      "400g de tomates concassées",
+      "1 oignon",
+      "3 gousses d'ail",
+      "1 morceau de gingembre",
+      "2 cuillères de curry en poudre",
+      "1 cuillère de curcuma",
+      "1 cuillère de cumin",
+      "Coriandre fraîche",
+      "Naan ou riz"
+    ],
+    "instructions": [
+      "Rincer les lentilles corail à l'eau froide.",
+      "Faire revenir l'oignon émincé dans une casserole avec un peu d'huile.",
+      "Ajouter l'ail et le gingembre râpés, cuire 1 minute.",
+      "Incorporer les épices (curry, curcuma, cumin) et mélanger.",
+      "Ajouter les lentilles, les tomates et le lait de coco.",
+      "Porter à ébullition puis réduire le feu. Laisser mijoter 20 minutes en remuant régulièrement.",
+      "Ajuster la consistance avec de l'eau si nécessaire.",
+      "Servir garni de coriandre fraîche avec du naan ou du riz."
+    ],
+    "nutrition": {
+      "protein": 14,
+      "carbs": 38,
+      "fat": 12,
+      "fiber": 8
+    }
+  },
+  {
+    "id": "recipe-17",
+    "title": "Chia Pudding Framboise",
+    "category": "Petit-déjeuner",
+    "diet": "Vegan",
+    "prepTime": 10,
+    "cookTime": 0,
+    "servings": 2,
+    "calories": 280,
+    "thumbnail": "https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Un pudding de graines de chia crémeux avec un coulis de framboises maison. Prêt la veille pour un matin sans stress.",
+    "ingredients": [
+      "60g de graines de chia",
+      "300ml de lait d'amande",
+      "2 cuillères de sirop d'érable",
+      "1 cuillère d'extrait de vanille",
+      "150g de framboises",
+      "Granola",
+      "Amandes effilées",
+      "Menthe fraîche"
+    ],
+    "instructions": [
+      "Dans un bol, mélanger les graines de chia avec le lait d'amande, le sirop d'érable et la vanille.",
+      "Bien remuer pour éviter les grumeaux.",
+      "Couvrir et réfrigérer toute la nuit.",
+      "Préparer le coulis : mixer 100g de framboises avec un peu de sirop d'érable.",
+      "Au moment de servir, répartir le pudding dans des verres.",
+      "Ajouter le coulis de framboises.",
+      "Garnir avec les framboises restantes, le granola, les amandes et la menthe."
+    ],
+    "nutrition": {
+      "protein": 8,
+      "carbs": 32,
+      "fat": 14,
+      "fiber": 12
+    }
+  },
+  {
+    "id": "recipe-18",
+    "title": "Bowl Burrito Végétarien",
+    "category": "Déjeuner",
+    "diet": "Végétarien",
+    "prepTime": 20,
+    "cookTime": 20,
+    "servings": 2,
+    "calories": 520,
+    "thumbnail": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Tous les saveurs d'un burrito dans un bowl healthy. Haricots noirs, guacamole et salsa fraîche.",
+    "ingredients": [
+      "200g de riz complet",
+      "1 boîte de haricots noirs",
+      "1 poivron rouge",
+      "100g de maïs",
+      "2 avocats",
+      "200g de tomates",
+      "1 oignon rouge",
+      "Jus de 2 citrons verts",
+      "Coriandre fraîche",
+      "Cumin",
+      "Crème fraîche",
+      "Piment jalapeño"
+    ],
+    "instructions": [
+      "Cuire le riz complet selon les instructions.",
+      "Égoutter et rincer les haricots noirs, les réchauffer avec du cumin.",
+      "Griller le poivron coupé en lanières et le maïs à la poêle.",
+      "Préparer le guacamole : écraser les avocats avec le jus de citron vert, sel, coriandre et piment.",
+      "Préparer la salsa : mélanger tomates coupées en dés, oignon rouge émincé, coriandre et jus de citron.",
+      "Assembler le bowl : riz au fond, puis haricots, poivron, maïs.",
+      "Ajouter le guacamole, la salsa et une cuillère de crème fraîche.",
+      "Garnir de coriandre fraîche et de piment."
+    ],
+    "nutrition": {
+      "protein": 16,
+      "carbs": 65,
+      "fat": 24,
+      "fiber": 18
+    }
+  },
+  {
+    "id": "recipe-19",
+    "title": "Soupe Butternut Gingembre",
+    "category": "Dîner",
+    "diet": "Vegan",
+    "prepTime": 15,
+    "cookTime": 30,
+    "servings": 4,
+    "calories": 180,
+    "thumbnail": "https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Une soupe veloutée de courge butternut relevée d'une touche de gingembre. Réconfortante et légère.",
+    "ingredients": [
+      "1 courge butternut",
+      "1 oignon",
+      "2 gousses d'ail",
+      "3 cm de gingembre frais",
+      "500ml de bouillon de légumes",
+      "200ml de lait de coco",
+      "Huile d'olive",
+      "Graines de courge",
+      "Crème de coco",
+      "Sel et poivre"
+    ],
+    "instructions": [
+      "Éplucher et couper la courge butternut en cubes.",
+      "Faire revenir l'oignon émincé dans une cocotte avec l'huile d'olive.",
+      "Ajouter l'ail et le gingembre râpés, faire revenir 1 minute.",
+      "Ajouter les cubes de courge et le bouillon de légumes.",
+      "Porter à ébullition puis laisser mijoter 25 minutes jusqu'à ce que la courge soit tendre.",
+      "Ajouter le lait de coco et mixer jusqu'à obtenir une texture veloutée.",
+      "Assaisonner de sel et poivre.",
+      "Servir avec un filet de crème de coco et des graines de courge grillées."
+    ],
+    "nutrition": {
+      "protein": 4,
+      "carbs": 28,
+      "fat": 8,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "recipe-20",
+    "title": "Barre Granola Maison",
+    "category": "Snack",
+    "diet": "Végétarien",
+    "prepTime": 15,
+    "cookTime": 25,
+    "servings": 10,
+    "calories": 185,
+    "thumbnail": "https://images.unsplash.com/photo-1490567674467-da37e571fc4e?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Des barres de céréales maison sans additifs. Parfaites pour un en-cas sain à emporter.",
+    "ingredients": [
+      "200g de flocons d'avoine",
+      "100g de miel",
+      "80g de beurre d'amande",
+      "50g d'amandes concassées",
+      "50g de noix de cajou",
+      "50g de cranberries séchées",
+      "50g de pépites de chocolat noir",
+      "30g de graines de tournesol",
+      "1 cuillère d'extrait de vanille",
+      "Pincée de sel"
+    ],
+    "instructions": [
+      "Préchauffer le four à 160°C.",
+      "Dans une casserole, faire chauffer le miel et le beurre d'amande jusqu'à obtenir un mélange lisse.",
+      "Retirer du feu et ajouter la vanille.",
+      "Dans un grand bol, mélanger les flocons d'avoine, les noix, les graines et le sel.",
+      "Verser le mélange de miel sur les ingrédients secs et bien mélanger.",
+      "Incorporer les cranberries et les pépites de chocolat.",
+      "Presser le mélange dans un moule rectangulaire tapissé de papier cuisson.",
+      "Cuire au four 20-25 minutes jusqu'à ce que ce soit doré.",
+      "Laisser refroidir complètement avant de couper en barres."
+    ],
+    "nutrition": {
+      "protein": 5,
+      "carbs": 24,
+      "fat": 9,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "recipe-21",
+    "title": "Tartare de Thon Asiatique",
+    "category": "Dîner",
+    "diet": null,
+    "prepTime": 20,
+    "cookTime": 0,
+    "servings": 2,
+    "calories": 280,
+    "thumbnail": "https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Un tartare de thon frais aux saveurs asiatiques. Léger et raffiné, parfait pour un dîner élégant.",
+    "ingredients": [
+      "300g de thon frais sushi grade",
+      "1 avocat",
+      "2 cuillères de sauce soja",
+      "1 cuillère d'huile de sésame",
+      "1 cuillère de mirin",
+      "1 oignon vert",
+      "1 cm de gingembre frais",
+      "Graines de sésame",
+      "Feuilles de shiso ou coriandre",
+      "Crackers de riz"
+    ],
+    "instructions": [
+      "Couper le thon en petits dés réguliers.",
+      "Couper l'avocat en dés de même taille.",
+      "Préparer la marinade : mélanger sauce soja, huile de sésame, mirin et gingembre râpé.",
+      "Dans un bol, mélanger délicatement le thon avec la marinade.",
+      "Dresser à l'aide d'un cercle : une couche d'avocat, puis le tartare de thon.",
+      "Garnir d'oignon vert émincé, de graines de sésame et de feuilles de shiso.",
+      "Servir immédiatement avec des crackers de riz."
+    ],
+    "nutrition": {
+      "protein": 32,
+      "carbs": 10,
+      "fat": 14,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "recipe-22",
+    "title": "Falafels au Four",
+    "category": "Déjeuner",
+    "diet": "Vegan",
+    "prepTime": 20,
+    "cookTime": 25,
+    "servings": 4,
+    "calories": 320,
+    "thumbnail": "https://images.unsplash.com/photo-1593001874117-c99c800e3eb7?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Des falafels croustillants cuits au four, version plus légère du classique. Servis avec sauce tahini.",
+    "ingredients": [
+      "400g de pois chiches secs (trempés une nuit)",
+      "1 oignon",
+      "4 gousses d'ail",
+      "1 bouquet de persil",
+      "1 bouquet de coriandre",
+      "2 cuillères de cumin",
+      "1 cuillère de coriandre en poudre",
+      "1/2 cuillère de piment de Cayenne",
+      "3 cuillères d'huile d'olive",
+      "Sel et poivre",
+      "Pain pita",
+      "Sauce tahini"
+    ],
+    "instructions": [
+      "Égoutter les pois chiches trempés.",
+      "Dans un robot, mixer les pois chiches avec l'oignon, l'ail, le persil et la coriandre.",
+      "Ajouter les épices, sel, poivre et 1 cuillère d'huile. Mixer jusqu'à obtenir une pâte granuleuse.",
+      "Réfrigérer 30 minutes.",
+      "Préchauffer le four à 200°C.",
+      "Former des boulettes et les disposer sur une plaque avec papier cuisson.",
+      "Badigeonner d'huile d'olive.",
+      "Cuire 25 minutes en retournant à mi-cuisson.",
+      "Servir dans un pita avec légumes et sauce tahini."
+    ],
+    "nutrition": {
+      "protein": 12,
+      "carbs": 38,
+      "fat": 12,
+      "fiber": 10
+    }
+  },
+  {
+    "id": "recipe-23",
+    "title": "Risotto aux Champignons",
+    "category": "Dîner",
+    "diet": "Végétarien",
+    "prepTime": 15,
+    "cookTime": 30,
+    "servings": 4,
+    "calories": 420,
+    "thumbnail": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Un risotto crémeux aux champignons de Paris et shiitake. Un plat italien réconfortant.",
+    "ingredients": [
+      "300g de riz arborio",
+      "300g de champignons variés",
+      "1L de bouillon de légumes chaud",
+      "150ml de vin blanc sec",
+      "1 oignon",
+      "2 gousses d'ail",
+      "50g de parmesan râpé",
+      "30g de beurre",
+      "2 cuillères d'huile d'olive",
+      "Thym frais",
+      "Persil haché"
+    ],
+    "instructions": [
+      "Nettoyer et trancher les champignons. Les faire sauter avec un peu de beurre et réserver.",
+      "Dans une casserole, faire revenir l'oignon émincé dans l'huile d'olive.",
+      "Ajouter le riz et le nacrer 2 minutes.",
+      "Verser le vin blanc et laisser absorber en remuant.",
+      "Ajouter le bouillon chaud louche par louche, en attendant l'absorption entre chaque ajout.",
+      "Continuer pendant 18-20 minutes jusqu'à ce que le riz soit al dente.",
+      "Incorporer les champignons, le parmesan, le reste de beurre et le thym.",
+      "Servir garni de persil et de parmesan supplémentaire."
+    ],
+    "nutrition": {
+      "protein": 12,
+      "carbs": 62,
+      "fat": 14,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "recipe-24",
+    "title": "Smoothie Protéiné Post-Workout",
+    "category": "Boisson",
+    "diet": "Végétarien",
+    "prepTime": 5,
+    "cookTime": 0,
+    "servings": 1,
+    "calories": 380,
+    "thumbnail": "https://images.unsplash.com/photo-1553530666-ba11a90a0c3b?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Le smoothie parfait après l'entraînement. Riche en protéines pour la récupération musculaire.",
+    "ingredients": [
+      "1 banane congelée",
+      "200ml de lait d'amande",
+      "1 scoop de protéine whey vanille",
+      "2 cuillères de beurre de cacahuète",
+      "1 cuillère de miel",
+      "1 cuillère de cacao en poudre",
+      "Glaçons",
+      "Flocons d'avoine (optionnel)"
+    ],
+    "instructions": [
+      "Mettre tous les ingrédients dans un blender.",
+      "Mixer jusqu'à obtenir une consistance lisse et crémeuse.",
+      "Ajouter des glaçons pour une texture plus épaisse.",
+      "Verser dans un grand verre.",
+      "Déguster dans les 30 minutes suivant l'entraînement."
+    ],
+    "nutrition": {
+      "protein": 32,
+      "carbs": 40,
+      "fat": 12,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "recipe-25",
+    "title": "Tacos Poisson Grillé",
+    "category": "Dîner",
+    "diet": null,
+    "prepTime": 20,
+    "cookTime": 10,
+    "servings": 4,
+    "calories": 380,
+    "thumbnail": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/aqAUmgE3WyM",
+    "description": "Des tacos frais au poisson grillé avec une salsa mangue et une crème chipotle. Un voyage au Mexique !",
+    "ingredients": [
+      "400g de filet de cabillaud",
+      "8 petites tortillas de maïs",
+      "1 mangue",
+      "1 avocat",
+      "100g de chou rouge",
+      "100ml de yaourt grec",
+      "1 cuillère de sauce chipotle",
+      "Jus de 2 citrons verts",
+      "Coriandre fraîche",
+      "Cumin, paprika",
+      "Sel et poivre"
+    ],
+    "instructions": [
+      "Assaisonner le poisson avec cumin, paprika, sel et jus de citron. Laisser mariner 10 minutes.",
+      "Préparer la salsa mangue : couper la mangue en dés et mélanger avec de la coriandre et du jus de citron vert.",
+      "Préparer la crème chipotle : mélanger yaourt grec et sauce chipotle.",
+      "Émincer finement le chou rouge et l'assaisonner.",
+      "Griller le poisson à la poêle 3-4 minutes de chaque côté.",
+      "Réchauffer les tortillas.",
+      "Assembler : chou rouge, morceaux de poisson, salsa mangue, avocat en tranches.",
+      "Arroser de crème chipotle et garnir de coriandre."
+    ],
+    "nutrition": {
+      "protein": 28,
+      "carbs": 35,
+      "fat": 14,
+      "fiber": 6
+    }
+  }
+]

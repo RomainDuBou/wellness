@@ -1,0 +1,442 @@
+[
+  {
+    "id": "yoga-1",
+    "title": "Yoga Matinal Énergisant",
+    "style": "Vinyasa",
+    "level": "Débutant",
+    "duration": 30,
+    "thumbnail": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Commencez votre journée avec cette séance dynamique de Vinyasa. Des mouvements fluides pour réveiller le corps en douceur et stimuler votre énergie pour la journée.",
+    "instructor": {
+      "name": "Marie Dubois",
+      "avatar": "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=150&h=150&fit=crop",
+      "bio": "Professeure certifiée avec 10 ans d'expérience en Vinyasa et Hatha yoga"
+    },
+    "benefits": [
+      "Améliore la circulation sanguine",
+      "Augmente l'énergie et la vitalité",
+      "Renforce les muscles profonds",
+      "Améliore la concentration"
+    ],
+    "equipment": ["Tapis de yoga", "Bloc de yoga (optionnel)"]
+  },
+  {
+    "id": "yoga-2",
+    "title": "Hatha Yoga pour la Souplesse",
+    "style": "Hatha",
+    "level": "Débutant",
+    "duration": 45,
+    "thumbnail": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Une séance douce de Hatha yoga axée sur les étirements profonds et la respiration consciente. Idéale pour améliorer votre souplesse en douceur.",
+    "instructor": {
+      "name": "Sophie Martin",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop",
+      "bio": "Spécialiste en Hatha yoga traditionnel, formée en Inde"
+    },
+    "benefits": [
+      "Améliore la souplesse globale",
+      "Réduit les tensions musculaires",
+      "Calme le système nerveux",
+      "Favorise la relaxation profonde"
+    ],
+    "equipment": ["Tapis de yoga", "Sangle de yoga", "Couverture"]
+  },
+  {
+    "id": "yoga-3",
+    "title": "Power Yoga Intensif",
+    "style": "Power Yoga",
+    "level": "Avancé",
+    "duration": 60,
+    "thumbnail": "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Un entraînement complet qui combine force, endurance et flexibilité. Cette séance dynamique va vous faire transpirer !",
+    "instructor": {
+      "name": "Thomas Laurent",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop",
+      "bio": "Coach sportif et professeur de Power Yoga, ancien athlète"
+    },
+    "benefits": [
+      "Renforcement musculaire complet",
+      "Améliore l'endurance cardiovasculaire",
+      "Brûle des calories efficacement",
+      "Développe la force mentale"
+    ],
+    "equipment": ["Tapis de yoga", "Serviette", "Bouteille d'eau"]
+  },
+  {
+    "id": "yoga-4",
+    "title": "Yin Yoga Relaxant",
+    "style": "Yin",
+    "level": "Tous niveaux",
+    "duration": 50,
+    "thumbnail": "https://images.unsplash.com/photo-1552196563-55cd4e45efb3?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Plongez dans une relaxation profonde avec le Yin Yoga. Des postures tenues longtemps pour libérer les tensions des tissus conjonctifs.",
+    "instructor": {
+      "name": "Camille Petit",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop",
+      "bio": "Praticienne de méditation et de Yin yoga depuis 15 ans"
+    },
+    "benefits": [
+      "Libère les tensions profondes",
+      "Améliore la mobilité articulaire",
+      "Favorise la méditation",
+      "Équilibre le système nerveux"
+    ],
+    "equipment": ["Tapis de yoga", "Bolster", "Blocs", "Couverture"]
+  },
+  {
+    "id": "yoga-5",
+    "title": "Yoga du Soir Anti-Stress",
+    "style": "Restauratif",
+    "level": "Débutant",
+    "duration": 25,
+    "thumbnail": "https://images.unsplash.com/photo-1510894347713-fc3ed6fdf539?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Terminez votre journée en douceur avec cette séance apaisante. Parfaite pour évacuer le stress et préparer un sommeil réparateur.",
+    "instructor": {
+      "name": "Marie Dubois",
+      "avatar": "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=150&h=150&fit=crop",
+      "bio": "Professeure certifiée avec 10 ans d'expérience en Vinyasa et Hatha yoga"
+    },
+    "benefits": [
+      "Réduit le stress et l'anxiété",
+      "Améliore la qualité du sommeil",
+      "Détend les muscles du dos",
+      "Calme le mental"
+    ],
+    "equipment": ["Tapis de yoga", "Couverture", "Oreiller"]
+  },
+  {
+    "id": "yoga-6",
+    "title": "Ashtanga Yoga Première Série",
+    "style": "Ashtanga",
+    "level": "Intermédiaire",
+    "duration": 75,
+    "thumbnail": "https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Découvrez la première série d'Ashtanga yoga. Une pratique structurée et dynamique qui suit une séquence précise de postures.",
+    "instructor": {
+      "name": "Lucas Bernard",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop",
+      "bio": "Certifié Ashtanga Yoga Research Institute, Mysore"
+    },
+    "benefits": [
+      "Développe force et flexibilité",
+      "Améliore la concentration",
+      "Purifie le corps par la chaleur interne",
+      "Crée une pratique disciplinée"
+    ],
+    "equipment": ["Tapis de yoga", "Serviette"]
+  },
+  {
+    "id": "yoga-7",
+    "title": "Yoga Prénatal",
+    "style": "Prénatal",
+    "level": "Tous niveaux",
+    "duration": 40,
+    "thumbnail": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Une séance adaptée pour les futures mamans. Des postures sécuritaires et des exercices de respiration pour accompagner la grossesse.",
+    "instructor": {
+      "name": "Emma Rousseau",
+      "avatar": "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=150&h=150&fit=crop",
+      "bio": "Sage-femme et professeure de yoga prénatal certifiée"
+    },
+    "benefits": [
+      "Soulage les douleurs de grossesse",
+      "Prépare à l'accouchement",
+      "Renforce le plancher pelvien",
+      "Réduit l'anxiété liée à la grossesse"
+    ],
+    "equipment": ["Tapis de yoga", "Bolster", "Couvertures", "Bloc"]
+  },
+  {
+    "id": "yoga-8",
+    "title": "Yoga Flow Créatif",
+    "style": "Vinyasa",
+    "level": "Intermédiaire",
+    "duration": 55,
+    "thumbnail": "https://images.unsplash.com/photo-1603988363607-e1e4a66962c6?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Laissez-vous porter par ce flow créatif qui combine mouvement et respiration. Une séance fluide et expressive pour vous reconnecter à votre corps.",
+    "instructor": {
+      "name": "Sophie Martin",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop",
+      "bio": "Spécialiste en Hatha yoga traditionnel, formée en Inde"
+    },
+    "benefits": [
+      "Améliore la coordination",
+      "Stimule la créativité",
+      "Renforce l'ensemble du corps",
+      "Libère les émotions bloquées"
+    ],
+    "equipment": ["Tapis de yoga"]
+  },
+  {
+    "id": "yoga-9",
+    "title": "Yoga pour le Dos",
+    "style": "Thérapeutique",
+    "level": "Tous niveaux",
+    "duration": 35,
+    "thumbnail": "https://images.unsplash.com/photo-1588286840104-8957b019727f?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Soulagez vos tensions dorsales avec cette séance thérapeutique. Des exercices ciblés pour renforcer et détendre le dos.",
+    "instructor": {
+      "name": "Camille Petit",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop",
+      "bio": "Praticienne de méditation et de Yin yoga depuis 15 ans"
+    },
+    "benefits": [
+      "Soulage les douleurs lombaires",
+      "Renforce les muscles du dos",
+      "Améliore la posture",
+      "Prévient les blessures"
+    ],
+    "equipment": ["Tapis de yoga", "Bloc", "Sangle"]
+  },
+  {
+    "id": "yoga-10",
+    "title": "Kundalini Yoga Éveil",
+    "style": "Kundalini",
+    "level": "Intermédiaire",
+    "duration": 45,
+    "thumbnail": "https://images.unsplash.com/photo-1545389336-cf090694435e?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Éveillez votre énergie intérieure avec le Kundalini yoga. Respirations, mantras et mouvements pour équilibrer vos chakras.",
+    "instructor": {
+      "name": "Nadia Karim",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&h=150&fit=crop",
+      "bio": "Enseignante Kundalini certifiée KRI, 12 ans de pratique"
+    },
+    "benefits": [
+      "Éveille l'énergie vitale",
+      "Équilibre les chakras",
+      "Renforce le système immunitaire",
+      "Développe l'intuition"
+    ],
+    "equipment": ["Tapis de yoga", "Coussin de méditation", "Couverture"]
+  },
+  {
+    "id": "yoga-11",
+    "title": "Yoga Nidra - Sommeil Yogique",
+    "style": "Nidra",
+    "level": "Tous niveaux",
+    "duration": 30,
+    "thumbnail": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Une méditation guidée profonde pour atteindre un état de relaxation totale. Équivalent à plusieurs heures de sommeil.",
+    "instructor": {
+      "name": "Camille Petit",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop",
+      "bio": "Praticienne de méditation et de Yin yoga depuis 15 ans"
+    },
+    "benefits": [
+      "Relaxation profonde",
+      "Réduit l'insomnie",
+      "Diminue l'anxiété",
+      "Régénère le corps et l'esprit"
+    ],
+    "equipment": ["Tapis de yoga", "Couverture", "Masque pour les yeux"]
+  },
+  {
+    "id": "yoga-12",
+    "title": "Yoga des Guerriers",
+    "style": "Power Yoga",
+    "level": "Avancé",
+    "duration": 50,
+    "thumbnail": "https://images.unsplash.com/photo-1549576490-b0b4831ef60a?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Une séance intense centrée sur les postures du guerrier. Développez votre force, votre équilibre et votre détermination.",
+    "instructor": {
+      "name": "Thomas Laurent",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop",
+      "bio": "Coach sportif et professeur de Power Yoga, ancien athlète"
+    },
+    "benefits": [
+      "Renforce les jambes et le core",
+      "Améliore l'équilibre",
+      "Développe la confiance",
+      "Sculpte le corps"
+    ],
+    "equipment": ["Tapis de yoga", "Serviette"]
+  },
+  {
+    "id": "yoga-13",
+    "title": "Méditation et Pranayama",
+    "style": "Méditation",
+    "level": "Tous niveaux",
+    "duration": 20,
+    "thumbnail": "https://images.unsplash.com/photo-1528319725582-ddc096101511?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Apprenez les techniques de respiration yogique et la méditation. Une séance pour calmer le mental et développer la conscience.",
+    "instructor": {
+      "name": "Nadia Karim",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&h=150&fit=crop",
+      "bio": "Enseignante Kundalini certifiée KRI, 12 ans de pratique"
+    },
+    "benefits": [
+      "Améliore la concentration",
+      "Réduit le stress",
+      "Oxygène le cerveau",
+      "Développe la pleine conscience"
+    ],
+    "equipment": ["Coussin de méditation", "Couverture"]
+  },
+  {
+    "id": "yoga-14",
+    "title": "Yoga Détox",
+    "style": "Vinyasa",
+    "level": "Intermédiaire",
+    "duration": 40,
+    "thumbnail": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Purifiez votre corps avec cette séance détoxifiante. Des torsions et des postures pour stimuler les organes d'élimination.",
+    "instructor": {
+      "name": "Marie Dubois",
+      "avatar": "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=150&h=150&fit=crop",
+      "bio": "Professeure certifiée avec 10 ans d'expérience en Vinyasa et Hatha yoga"
+    },
+    "benefits": [
+      "Stimule le système digestif",
+      "Aide à l'élimination des toxines",
+      "Améliore la circulation lymphatique",
+      "Booste l'énergie"
+    ],
+    "equipment": ["Tapis de yoga", "Bloc"]
+  },
+  {
+    "id": "yoga-15",
+    "title": "Yoga sur Chaise",
+    "style": "Adapté",
+    "level": "Débutant",
+    "duration": 25,
+    "thumbnail": "https://images.unsplash.com/photo-1552196563-55cd4e45efb3?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Une séance accessible à tous, y compris aux personnes à mobilité réduite. Pratiquez le yoga confortablement assis sur une chaise.",
+    "instructor": {
+      "name": "Emma Rousseau",
+      "avatar": "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=150&h=150&fit=crop",
+      "bio": "Sage-femme et professeure de yoga prénatal certifiée"
+    },
+    "benefits": [
+      "Accessible à tous",
+      "Améliore la mobilité",
+      "Réduit les douleurs articulaires",
+      "Favorise la relaxation"
+    ],
+    "equipment": ["Chaise stable"]
+  },
+  {
+    "id": "yoga-16",
+    "title": "Yoga Inversions",
+    "style": "Vinyasa",
+    "level": "Avancé",
+    "duration": 45,
+    "thumbnail": "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Explorez le monde des inversions en toute sécurité. Du chien tête en bas à la posture sur la tête, progressez à votre rythme.",
+    "instructor": {
+      "name": "Lucas Bernard",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop",
+      "bio": "Certifié Ashtanga Yoga Research Institute, Mysore"
+    },
+    "benefits": [
+      "Améliore la circulation sanguine vers le cerveau",
+      "Renforce les bras et les épaules",
+      "Développe l'équilibre",
+      "Booste la confiance en soi"
+    ],
+    "equipment": ["Tapis de yoga", "Mur", "Bloc"]
+  },
+  {
+    "id": "yoga-17",
+    "title": "Yoga et Stretching Profond",
+    "style": "Yin",
+    "level": "Intermédiaire",
+    "duration": 60,
+    "thumbnail": "https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Combinez yoga et étirements profonds pour une flexibilité optimale. Des postures tenues pour relâcher les tissus en profondeur.",
+    "instructor": {
+      "name": "Camille Petit",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop",
+      "bio": "Praticienne de méditation et de Yin yoga depuis 15 ans"
+    },
+    "benefits": [
+      "Améliore la souplesse",
+      "Libère les fascias",
+      "Réduit les tensions chroniques",
+      "Favorise la récupération"
+    ],
+    "equipment": ["Tapis de yoga", "Bolster", "Blocs", "Sangle"]
+  },
+  {
+    "id": "yoga-18",
+    "title": "Wake Up Yoga",
+    "style": "Hatha",
+    "level": "Débutant",
+    "duration": 15,
+    "thumbnail": "https://images.unsplash.com/photo-1510894347713-fc3ed6fdf539?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "15 minutes pour bien démarrer la journée ! Une courte séance efficace pour réveiller le corps et l'esprit.",
+    "instructor": {
+      "name": "Sophie Martin",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop",
+      "bio": "Spécialiste en Hatha yoga traditionnel, formée en Inde"
+    },
+    "benefits": [
+      "Réveil en douceur",
+      "Boost d'énergie rapide",
+      "Étire le corps endormi",
+      "Prépare à la journée"
+    ],
+    "equipment": ["Tapis de yoga"]
+  },
+  {
+    "id": "yoga-19",
+    "title": "Yoga Outdoor Nature",
+    "style": "Vinyasa",
+    "level": "Tous niveaux",
+    "duration": 45,
+    "thumbnail": "https://images.unsplash.com/photo-1588286840104-8957b019727f?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "Une séance spécialement conçue pour être pratiquée en plein air. Reconnectez-vous à la nature tout en pratiquant le yoga.",
+    "instructor": {
+      "name": "Marie Dubois",
+      "avatar": "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=150&h=150&fit=crop",
+      "bio": "Professeure certifiée avec 10 ans d'expérience en Vinyasa et Hatha yoga"
+    },
+    "benefits": [
+      "Connexion à la nature",
+      "Air frais et vitamine D",
+      "Réduction du stress",
+      "Améliore l'humeur"
+    ],
+    "equipment": ["Tapis de yoga", "Tenue adaptée à la météo"]
+  },
+  {
+    "id": "yoga-20",
+    "title": "Yoga Bikram Adapté",
+    "style": "Bikram",
+    "level": "Avancé",
+    "duration": 90,
+    "thumbnail": "https://images.unsplash.com/photo-1545389336-cf090694435e?w=800&h=600&fit=crop",
+    "video": "https://www.youtube.com/embed/v7AYKMP6rOE",
+    "description": "La séquence complète des 26 postures de Bikram yoga. Une pratique intense pour les yogis expérimentés.",
+    "instructor": {
+      "name": "Thomas Laurent",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop",
+      "bio": "Coach sportif et professeur de Power Yoga, ancien athlète"
+    },
+    "benefits": [
+      "Détoxification profonde",
+      "Améliore la flexibilité",
+      "Renforce tous les muscles",
+      "Développe l'endurance mentale"
+    ],
+    "equipment": ["Tapis de yoga", "Serviette", "Bouteille d'eau", "Vêtements légers"]
+  }
+]

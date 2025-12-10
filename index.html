@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <title>ZENFLOW - Yoga, Pilates & Nutrition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="bg-white text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50" id="navbar">
+      <div class="max-w-7xl mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <a href="/" class="flex items-center group">
+            <div class="relative mr-3">
+              <div class="w-10 h-10 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-teal-500/30">
+                <i class="fas fa-spa text-white text-lg"></i>
+              </div>
+              <div class="absolute -top-1 -right-1 w-3 h-3 bg-emerald-400 rounded-full animate-pulse"></div>
+            </div>
+            <div class="flex flex-col leading-none">
+              <span class="text-2xl font-black tracking-tight">
+                <span class="text-gray-800">ZEN</span><span class="gradient-text">FLOW</span>
+              </span>
+              <span class="text-[10px] text-gray-500 uppercase tracking-[0.2em] font-medium">Body & Mind Wellness</span>
+            </div>
+          </a>
+          <div class="hidden md:flex items-center space-x-8" id="navbar-links">
+            <a href="#hero" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Accueil</a>
+            <a href="/pages/yoga/index.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Yoga</a>
+            <a href="/pages/pilates/index.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Pilates</a>
+            <a href="/pages/recipes/index.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Recettes</a>
+            <a href="/pages/blog.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Blog</a>
+            <a href="/pages/about.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">À propos</a>
+          </div>
+          <button id="menu-toggle" class="md:hidden text-teal-500 text-2xl">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+      <!-- Background Image -->
+      <div class="absolute inset-0">
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=1920&h=1080&fit=crop" 
+             alt="Yoga" class="w-full h-full object-cover" />
+        <!-- Light Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-b from-white/70 via-white/50 to-white"></div>
+      </div>
+      <div class="relative z-10 max-w-7xl mx-auto px-6 py-20 text-center">
+        <div class="fade-in-up">
+          <span class="inline-block px-4 py-2 bg-teal-50 text-teal-600 rounded-full text-sm font-medium mb-6">
+            <i class="fas fa-leaf mr-2"></i>Votre bien-être commence ici
+          </span>
+          <h1 class="text-5xl md:text-7xl font-black mb-6 text-gray-800">
+            Trouvez votre <span class="gradient-text">équilibre</span>
+          </h1>
+          <p class="text-xl md:text-2xl text-gray-600 mb-12 max-w-3xl mx-auto">
+            Yoga, Pilates et nutrition saine pour une vie harmonieuse. Découvrez nos cours, nos recettes et transformez votre quotidien.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-6 justify-center">
+            <a class="btn-primary px-10 py-4 rounded-full text-lg inline-block" href="/pages/yoga/index.html">
+              <i class="fas fa-play mr-2"></i>Explorer les cours
+            </a>
+            <a class="btn-outline px-10 py-4 rounded-full text-lg inline-block" href="/pages/recipes/index.html">
+              <i class="fas fa-utensils mr-2"></i>Voir les recettes
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Floating badges -->
+      <div class="absolute top-28 right-4 xl:right-16 glass-card rounded-2xl p-4 floating hidden xl:block">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-full flex items-center justify-center">
+            <i class="fas fa-om text-white text-xl"></i>
+          </div>
+          <div class="text-left">
+            <p class="text-xs text-gray-500 uppercase">Séances Yoga</p>
+            <p class="text-2xl font-bold text-gray-800">120+</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="absolute top-28 left-4 xl:left-16 glass-card rounded-2xl p-4 floating hidden xl:block" style="animation-delay: 0.5s">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-indigo-500 rounded-full flex items-center justify-center">
+            <i class="fas fa-person-walking text-white text-xl"></i>
+          </div>
+          <div class="text-left">
+            <p class="text-xs text-gray-500 uppercase">Cours Pilates</p>
+            <p class="text-2xl font-bold text-gray-800">80+</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="absolute bottom-32 left-4 xl:left-16 glass-card rounded-2xl p-4 floating hidden xl:block" style="animation-delay: 1s">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-gradient-to-br from-orange-400 to-pink-500 rounded-full flex items-center justify-center">
+            <i class="fas fa-carrot text-white text-xl"></i>
+          </div>
+          <div class="text-left">
+            <p class="text-xs text-gray-500 uppercase">Recettes</p>
+            <p class="text-2xl font-bold text-gray-800">200+</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="absolute bottom-32 right-4 xl:right-16 glass-card rounded-2xl p-4 floating hidden xl:block" style="animation-delay: 1.5s">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-pink-500 rounded-full flex items-center justify-center">
+            <i class="fas fa-heart text-white text-xl"></i>
+          </div>
+          <div class="text-left">
+            <p class="text-xs text-gray-500 uppercase">Communauté</p>
+            <p class="text-2xl font-bold text-gray-800">25K+</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Scroll indicator -->
+      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+        <i class="fas fa-chevron-down text-teal-500 text-2xl"></i>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="py-20 relative bg-gradient-to-br from-teal-50 to-blue-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div class="text-center scale-in">
+            <div class="counter text-5xl font-black" data-target="350">0</div>
+            <p class="text-gray-500 mt-2">Cours disponibles</p>
+          </div>
+          <div class="text-center scale-in" style="transition-delay: 0.1s">
+            <div class="counter text-5xl font-black" data-target="25000">0</div>
+            <p class="text-gray-500 mt-2">Membres actifs</p>
+          </div>
+          <div class="text-center scale-in" style="transition-delay: 0.2s">
+            <div class="counter text-5xl font-black" data-target="200">0</div>
+            <p class="text-gray-500 mt-2">Recettes saines</p>
+          </div>
+          <div class="text-center scale-in" style="transition-delay: 0.3s">
+            <div class="counter text-5xl font-black" data-target="98">0</div>
+            <p class="text-gray-500 mt-2">% Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Yoga Section -->
+    <section class="py-20 px-6 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <span class="inline-block px-4 py-2 bg-teal-50 text-teal-600 rounded-full text-sm font-medium mb-4">
+            <i class="fas fa-om mr-2"></i>Yoga
+          </span>
+          <h2 class="text-4xl md:text-6xl font-black mb-4 text-gray-800 slide-in-left">
+            Séances de <span class="gradient-text">Yoga</span>
+          </h2>
+          <p class="text-xl text-gray-500 max-w-2xl mx-auto">
+            Des cours pour tous les niveaux, du débutant au yogi confirmé
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Yoga Card 1 -->
+          <div class="card-light rounded-2xl overflow-hidden group fade-in-up">
+            <div class="image-overlay h-56">
+              <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&h=400&fit=crop" 
+                   alt="Yoga Matinal" class="w-full h-full object-cover" />
+              <div class="absolute top-4 left-4 z-10">
+                <span class="bg-teal-500 text-white px-3 py-1 rounded-full font-medium text-xs">Débutant</span>
+              </div>
+              <div class="absolute top-4 right-4 z-10">
+                <span class="bg-white/90 text-gray-700 px-3 py-1 rounded-full font-medium text-xs">
+                  <i class="far fa-clock mr-1"></i>30 min
+                </span>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <h3 class="text-xl font-bold text-gray-800">Yoga Matinal Énergisant</h3>
+              <p class="text-gray-500 text-sm">Réveillez votre corps en douceur avec cette séance matinale parfaite pour bien démarrer la journée.</p>
+              <div class="flex items-center gap-4 text-sm text-gray-400">
+                <span><i class="fas fa-fire mr-1 text-orange-400"></i>180 kcal</span>
+                <span><i class="fas fa-spa mr-1 text-teal-400"></i>Vinyasa</span>
+              </div>
+              <a href="/pages/yoga/detail.html?id=yoga-matinal" 
+                 class="btn-primary w-full text-center py-3 rounded-full inline-block text-sm">
+                Commencer la séance
+              </a>
+            </div>
+          </div>
+
+          <!-- Yoga Card 2 -->
+          <div class="card-light rounded-2xl overflow-hidden group fade-in-up" style="transition-delay: 0.1s">
+            <div class="image-overlay h-56">
+              <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=600&h=400&fit=crop" 
+                   alt="Hatha Yoga" class="w-full h-full object-cover" />
+              <div class="absolute top-4 left-4 z-10">
+                <span class="bg-blue-500 text-white px-3 py-1 rounded-full font-medium text-xs">Intermédiaire</span>
+              </div>
+              <div class="absolute top-4 right-4 z-10">
+                <span class="bg-white/90 text-gray-700 px-3 py-1 rounded-full font-medium text-xs">
+                  <i class="far fa-clock mr-1"></i>45 min
+                </span>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <h3 class="text-xl font-bold text-gray-800">Hatha Yoga Équilibre</h3>
+              <p class="text-gray-500 text-sm">Trouvez l'harmonie entre force et souplesse avec cette pratique traditionnelle du Hatha Yoga.</p>
+              <div class="flex items-center gap-4 text-sm text-gray-400">
+                <span><i class="fas fa-fire mr-1 text-orange-400"></i>220 kcal</span>
+                <span><i class="fas fa-spa mr-1 text-teal-400"></i>Hatha</span>
+              </div>
+              <a href="/pages/yoga/detail.html?id=hatha-equilibre" 
+                 class="btn-primary w-full text-center py-3 rounded-full inline-block text-sm">
+                Commencer la séance
+              </a>
+            </div>
+          </div>
+
+          <!-- Yoga Card 3 -->
+          <div class="card-light rounded-2xl overflow-hidden group fade-in-up" style="transition-delay: 0.2s">
+            <div class="image-overlay h-56">
+              <img src="https://images.unsplash.com/photo-1510894347713-fc3ed6fdf539?w=600&h=400&fit=crop" 
+                   alt="Yoga Relaxation" class="w-full h-full object-cover" />
+              <div class="absolute top-4 left-4 z-10">
+                <span class="bg-purple-500 text-white px-3 py-1 rounded-full font-medium text-xs">Tous niveaux</span>
+              </div>
+              <div class="absolute top-4 right-4 z-10">
+                <span class="bg-white/90 text-gray-700 px-3 py-1 rounded-full font-medium text-xs">
+                  <i class="far fa-clock mr-1"></i>60 min
+                </span>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <h3 class="text-xl font-bold text-gray-800">Yoga Nidra Relaxation</h3>
+              <p class="text-gray-500 text-sm">Plongez dans un état de relaxation profonde avec le yoga du sommeil conscient.</p>
+              <div class="flex items-center gap-4 text-sm text-gray-400">
+                <span><i class="fas fa-fire mr-1 text-orange-400"></i>80 kcal</span>
+                <span><i class="fas fa-spa mr-1 text-teal-400"></i>Nidra</span>
+              </div>
+              <a href="/pages/yoga/detail.html?id=yoga-nidra" 
+                 class="btn-primary w-full text-center py-3 rounded-full inline-block text-sm">
+                Commencer la séance
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-12">
+          <a href="/pages/yoga/index.html" class="btn-outline px-8 py-4 rounded-full inline-block">
+            <i class="fas fa-om mr-2"></i>Voir tous les cours de yoga
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Pilates Section -->
+    <section class="py-20 px-6 bg-gradient-to-br from-blue-50 to-indigo-50">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <span class="inline-block px-4 py-2 bg-blue-100 text-blue-600 rounded-full text-sm font-medium mb-4">
+            <i class="fas fa-person-walking mr-2"></i>Pilates
+          </span>
+          <h2 class="text-4xl md:text-6xl font-black mb-4 text-gray-800 slide-in-left">
+            Cours de <span class="gradient-text-blue">Pilates</span>
+          </h2>
+          <p class="text-xl text-gray-500 max-w-2xl mx-auto">
+            Renforcez votre corps en profondeur et améliorez votre posture
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Pilates Card 1 -->
+          <div class="card-light rounded-2xl overflow-hidden group fade-in-up">
+            <div class="image-overlay h-56">
+              <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&h=400&fit=crop" 
+                   alt="Pilates Mat" class="w-full h-full object-cover" />
+              <div class="absolute top-4 left-4 z-10">
+                <span class="bg-blue-500 text-white px-3 py-1 rounded-full font-medium text-xs">Débutant</span>
+              </div>
+              <div class="absolute top-4 right-4 z-10">
+                <span class="bg-white/90 text-gray-700 px-3 py-1 rounded-full font-medium text-xs">
+                  <i class="far fa-clock mr-1"></i>30 min
+                </span>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <h3 class="text-xl font-bold text-gray-800">Pilates Mat Fondamentaux</h3>
+              <p class="text-gray-500 text-sm">Découvrez les bases du Pilates au sol pour renforcer votre centre et améliorer votre posture.</p>
+              <div class="flex items-center gap-4 text-sm text-gray-400">
+                <span><i class="fas fa-fire mr-1 text-orange-400"></i>200 kcal</span>
+                <span><i class="fas fa-bullseye mr-1 text-blue-400"></i>Core</span>
+              </div>
+              <a href="/pages/pilates/detail.html?id=pilates-mat-basics" 
+                 class="btn-primary-blue w-full text-center py-3 rounded-full inline-block text-sm">
+                Commencer la séance
+              </a>
+            </div>
+          </div>
+
+          <!-- Pilates Card 2 -->
+          <div class="card-light rounded-2xl overflow-hidden group fade-in-up" style="transition-delay: 0.1s">
+            <div class="image-overlay h-56">
+              <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&h=400&fit=crop" 
+                   alt="Pilates Reformer" class="w-full h-full object-cover" />
+              <div class="absolute top-4 left-4 z-10">
+                <span class="bg-indigo-500 text-white px-3 py-1 rounded-full font-medium text-xs">Intermédiaire</span>
+              </div>
+              <div class="absolute top-4 right-4 z-10">
+                <span class="bg-white/90 text-gray-700 px-3 py-1 rounded-full font-medium text-xs">
+                  <i class="far fa-clock mr-1"></i>45 min
+                </span>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <h3 class="text-xl font-bold text-gray-800">Pilates Sculpt & Tone</h3>
+              <p class="text-gray-500 text-sm">Sculptez votre silhouette avec cette séance intense ciblant tous les groupes musculaires.</p>
+              <div class="flex items-center gap-4 text-sm text-gray-400">
+                <span><i class="fas fa-fire mr-1 text-orange-400"></i>280 kcal</span>
+                <span><i class="fas fa-bullseye mr-1 text-blue-400"></i>Full Body</span>
+              </div>
+              <a href="/pages/pilates/detail.html?id=pilates-sculpt" 
+                 class="btn-primary-blue w-full text-center py-3 rounded-full inline-block text-sm">
+                Commencer la séance
+              </a>
+            </div>
+          </div>
+
+          <!-- Pilates Card 3 -->
+          <div class="card-light rounded-2xl overflow-hidden group fade-in-up" style="transition-delay: 0.2s">
+            <div class="image-overlay h-56">
+              <img src="https://images.unsplash.com/photo-1540206395-68808572332f?w=600&h=400&fit=crop" 
+                   alt="Pilates Stretching" class="w-full h-full object-cover" />
+              <div class="absolute top-4 left-4 z-10">
+                <span class="bg-purple-500 text-white px-3 py-1 rounded-full font-medium text-xs">Tous niveaux</span>
+              </div>
+              <div class="absolute top-4 right-4 z-10">
+                <span class="bg-white/90 text-gray-700 px-3 py-1 rounded-full font-medium text-xs">
+                  <i class="far fa-clock mr-1"></i>25 min
+                </span>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <h3 class="text-xl font-bold text-gray-800">Pilates Stretch & Release</h3>
+              <p class="text-gray-500 text-sm">Libérez les tensions et gagnez en souplesse avec cette séance d'étirements profonds.</p>
+              <div class="flex items-center gap-4 text-sm text-gray-400">
+                <span><i class="fas fa-fire mr-1 text-orange-400"></i>120 kcal</span>
+                <span><i class="fas fa-bullseye mr-1 text-blue-400"></i>Flexibilité</span>
+              </div>
+              <a href="/pages/pilates/detail.html?id=pilates-stretch" 
+                 class="btn-primary-blue w-full text-center py-3 rounded-full inline-block text-sm">
+                Commencer la séance
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-12">
+          <a href="/pages/pilates/index.html" class="btn-outline-blue px-8 py-4 rounded-full inline-block">
+            <i class="fas fa-person-walking mr-2"></i>Voir tous les cours de pilates
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Recipes Section -->
+    <section class="py-20 px-6 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <span class="inline-block px-4 py-2 bg-orange-50 text-orange-600 rounded-full text-sm font-medium mb-4">
+            <i class="fas fa-utensils mr-2"></i>Nutrition
+          </span>
+          <h2 class="text-4xl md:text-6xl font-black mb-4 text-gray-800 slide-in-left">
+            Recettes <span class="gradient-text-orange">Healthy</span>
+          </h2>
+          <p class="text-xl text-gray-500 max-w-2xl mx-auto">
+            Des recettes délicieuses et équilibrées pour nourrir votre corps et votre esprit
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-4 gap-6">
+          <!-- Recipe Card 1 -->
+          <div class="card-light rounded-2xl overflow-hidden group fade-in-up">
+            <div class="image-overlay h-48">
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&h=400&fit=crop" 
+                   alt="Buddha Bowl" class="w-full h-full object-cover" />
+              <div class="absolute top-3 left-3 z-10">
+                <span class="bg-green-500 text-white px-2 py-1 rounded-full font-medium text-xs">Végétarien</span>
+              </div>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-bold text-gray-800">Buddha Bowl Quinoa</h3>
+              <div class="flex items-center gap-3 text-xs text-gray-400">
+                <span><i class="far fa-clock mr-1"></i>25 min</span>
+                <span><i class="fas fa-fire mr-1 text-orange-400"></i>380 kcal</span>
+              </div>
+              <a href="/pages/recipes/detail.html?id=buddha-bowl-quinoa" class="text-teal-500 text-sm font-medium hover:underline">
+                Voir la recette →
+              </a>
+            </div>
+          </div>
+
+          <!-- Recipe Card 2 -->
+          <div class="card-light rounded-2xl overflow-hidden group fade-in-up" style="transition-delay: 0.1s">
+            <div class="image-overlay h-48">
+              <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&h=400&fit=crop" 
+                   alt="Smoothie Bowl" class="w-full h-full object-cover" />
+              <div class="absolute top-3 left-3 z-10">
+                <span class="bg-pink-500 text-white px-2 py-1 rounded-full font-medium text-xs">Petit-déj</span>
+              </div>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-bold text-gray-800">Smoothie Bowl Açaï</h3>
+              <div class="flex items-center gap-3 text-xs text-gray-400">
+                <span><i class="far fa-clock mr-1"></i>10 min</span>
+                <span><i class="fas fa-fire mr-1 text-orange-400"></i>320 kcal</span>
+              </div>
+              <a href="/pages/recipes/detail.html?id=smoothie-bowl-acai" class="text-teal-500 text-sm font-medium hover:underline">
+                Voir la recette →
+              </a>
+            </div>
+          </div>
+
+          <!-- Recipe Card 3 -->
+          <div class="card-light rounded-2xl overflow-hidden group fade-in-up" style="transition-delay: 0.2s">
+            <div class="image-overlay h-48">
+              <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&h=400&fit=crop" 
+                   alt="Saumon" class="w-full h-full object-cover" />
+              <div class="absolute top-3 left-3 z-10">
+                <span class="bg-blue-500 text-white px-2 py-1 rounded-full font-medium text-xs">Protéiné</span>
+              </div>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-bold text-gray-800">Saumon Teriyaki</h3>
+              <div class="flex items-center gap-3 text-xs text-gray-400">
+                <span><i class="far fa-clock mr-1"></i>30 min</span>
+                <span><i class="fas fa-fire mr-1 text-orange-400"></i>450 kcal</span>
+              </div>
+              <a href="/pages/recipes/detail.html?id=saumon-teriyaki" class="text-teal-500 text-sm font-medium hover:underline">
+                Voir la recette →
+              </a>
+            </div>
+          </div>
+
+          <!-- Recipe Card 4 -->
+          <div class="card-light rounded-2xl overflow-hidden group fade-in-up" style="transition-delay: 0.3s">
+            <div class="image-overlay h-48">
+              <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&h=400&fit=crop" 
+                   alt="Salade" class="w-full h-full object-cover" />
+              <div class="absolute top-3 left-3 z-10">
+                <span class="bg-emerald-500 text-white px-2 py-1 rounded-full font-medium text-xs">Light</span>
+              </div>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-bold text-gray-800">Salade Méditerranée</h3>
+              <div class="flex items-center gap-3 text-xs text-gray-400">
+                <span><i class="far fa-clock mr-1"></i>15 min</span>
+                <span><i class="fas fa-fire mr-1 text-orange-400"></i>280 kcal</span>
+              </div>
+              <a href="/pages/recipes/detail.html?id=salade-mediterranee" class="text-teal-500 text-sm font-medium hover:underline">
+                Voir la recette →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-12">
+          <a href="/pages/recipes/index.html" class="btn-outline-orange px-8 py-4 rounded-full inline-block">
+            <i class="fas fa-book-open mr-2"></i>Voir toutes les recettes
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="py-20 px-6 relative overflow-hidden bg-gradient-to-br from-teal-600 to-emerald-700">
+      <div class="absolute inset-0 opacity-10">
+        <div class="absolute inset-0 dot-pattern"></div>
+      </div>
+      <div class="relative z-10 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="slide-in-left text-white">
+            <span class="inline-block px-4 py-2 bg-white/20 rounded-full text-sm font-medium mb-6">
+              <i class="fas fa-star mr-2"></i>Programmes complets
+            </span>
+            <h2 class="text-4xl md:text-6xl font-black mb-6">
+              Transformez-vous en <span class="text-yellow-300">8 semaines</span>
+            </h2>
+            <p class="text-xl text-white/80 mb-8">
+              Des programmes structurés combinant yoga, pilates et nutrition pour des résultats durables.
+            </p>
+            <div class="space-y-6">
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 bg-white/20 rounded-xl flex items-center justify-center">
+                  <i class="fas fa-leaf text-yellow-300 text-xl"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-lg">Détox & Renouveau</h4>
+                  <p class="text-white/70 text-sm">4 semaines de purification corps et esprit</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 bg-white/20 rounded-xl flex items-center justify-center">
+                  <i class="fas fa-bolt text-yellow-300 text-xl"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-lg">Énergie & Vitalité</h4>
+                  <p class="text-white/70 text-sm">8 semaines pour retrouver votre énergie</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 bg-white/20 rounded-xl flex items-center justify-center">
+                  <i class="fas fa-moon text-yellow-300 text-xl"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-lg">Sérénité & Sommeil</h4>
+                  <p class="text-white/70 text-sm">6 semaines pour un sommeil réparateur</p>
+                </div>
+              </div>
+            </div>
+            <a href="/pages/about.html" class="inline-block mt-8 bg-white text-teal-600 px-8 py-4 rounded-full font-bold hover:bg-yellow-300 hover:text-teal-700 transition">
+              <i class="fas fa-arrow-right mr-2"></i>Découvrir les programmes
+            </a>
+          </div>
+          <div class="slide-in-right">
+            <div class="relative">
+              <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=800&h=800&fit=crop" 
+                   alt="Wellness" class="rounded-3xl shadow-2xl" />
+              <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl p-6 shadow-xl">
+                <div class="flex items-center gap-4">
+                  <div class="text-4xl font-black gradient-text">+89%</div>
+                  <div>
+                    <p class="text-xs text-gray-500 uppercase">Bien-être ressenti</p>
+                    <p class="font-bold text-gray-800">En 8 semaines</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 px-6 bg-gray-50">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <span class="inline-block px-4 py-2 bg-pink-50 text-pink-600 rounded-full text-sm font-medium mb-4">
+            <i class="fas fa-heart mr-2"></i>Témoignages
+          </span>
+          <h2 class="text-4xl md:text-6xl font-black mb-4 text-gray-800">
+            Ce qu'ils <span class="gradient-text-pink">disent</span>
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white rounded-2xl p-8 shadow-lg scale-in">
+            <div class="flex items-center mb-6">
+              <img src="https://i.pravatar.cc/100?img=5" alt="Marie" 
+                   class="w-14 h-14 rounded-full border-2 border-teal-400 mr-4" />
+              <div>
+                <h4 class="font-bold text-gray-800">Marie L.</h4>
+                <div class="text-yellow-400 text-sm">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600 italic">
+              "J'ai découvert le yoga il y a 6 mois grâce à ZenFlow. Les cours sont parfaits pour les débutants et j'ai enfin trouvé la sérénité que je cherchais."
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-8 shadow-lg scale-in">
+            <div class="flex items-center mb-6">
+              <img src="https://i.pravatar.cc/100?img=12" alt="Julie" 
+                   class="w-14 h-14 rounded-full border-2 border-teal-400 mr-4" />
+              <div>
+                <h4 class="font-bold text-gray-800">Julie P.</h4>
+                <div class="text-yellow-400 text-sm">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600 italic">
+              "Les recettes sont délicieuses et faciles à préparer ! J'ai perdu 8kg en 3 mois tout en me régalant. Merci pour ces idées healthy."
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-8 shadow-lg scale-in">
+            <div class="flex items-center mb-6">
+              <img src="https://i.pravatar.cc/100?img=9" alt="Sophie" 
+                   class="w-14 h-14 rounded-full border-2 border-teal-400 mr-4" />
+              <div>
+                <h4 class="font-bold text-gray-800">Sophie M.</h4>
+                <div class="text-yellow-400 text-sm">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600 italic">
+              "Le Pilates a transformé ma posture et mes douleurs de dos ont disparu. Les cours sont bien expliqués et progressifs."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Preview -->
+    <section class="py-20 px-6 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <span class="inline-block px-4 py-2 bg-indigo-50 text-indigo-600 rounded-full text-sm font-medium mb-4">
+            <i class="fas fa-newspaper mr-2"></i>Blog
+          </span>
+          <h2 class="text-4xl md:text-6xl font-black mb-4 text-gray-800">
+            Derniers <span class="gradient-text-indigo">articles</span>
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <article class="card-light rounded-2xl overflow-hidden fade-in-up">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&h=300&fit=crop" 
+                 alt="Blog" class="w-full h-48 object-cover" />
+            <div class="p-6">
+              <span class="text-teal-500 text-sm font-medium">Bien-être</span>
+              <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3">5 postures de yoga pour soulager le stress</h3>
+              <p class="text-gray-500 text-sm mb-4">Découvrez les postures les plus efficaces pour évacuer le stress quotidien...</p>
+              <a href="/pages/blog/yoga-stress.html" class="text-teal-500 font-medium hover:underline">Lire la suite →</a>
+            </div>
+          </article>
+
+          <article class="card-light rounded-2xl overflow-hidden fade-in-up">
+            <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=600&h=300&fit=crop" 
+                 alt="Blog" class="w-full h-48 object-cover" />
+            <div class="p-6">
+              <span class="text-orange-500 text-sm font-medium">Nutrition</span>
+              <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3">Les super-aliments pour booster votre énergie</h3>
+              <p class="text-gray-500 text-sm mb-4">Quels aliments intégrer à votre alimentation pour une énergie optimale...</p>
+              <a href="/pages/blog/superaliments-energie.html" class="text-teal-500 font-medium hover:underline">Lire la suite →</a>
+            </div>
+          </article>
+
+          <article class="card-light rounded-2xl overflow-hidden fade-in-up">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=300&fit=crop" 
+                 alt="Blog" class="w-full h-48 object-cover" />
+            <div class="p-6">
+              <span class="text-blue-500 text-sm font-medium">Pilates</span>
+              <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3">Pilates vs Yoga : quelle pratique choisir ?</h3>
+              <p class="text-gray-500 text-sm mb-4">Comprendre les différences pour choisir la pratique qui vous correspond...</p>
+              <a href="/pages/blog/pilates-vs-yoga.html" class="text-teal-500 font-medium hover:underline">Lire la suite →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center mt-12">
+          <a href="/pages/blog.html" class="btn-outline px-8 py-4 rounded-full inline-block">
+            <i class="fas fa-book mr-2"></i>Voir tous les articles
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter CTA -->
+    <section class="py-20 px-6 bg-gradient-to-br from-teal-50 via-blue-50 to-purple-50">
+      <div class="max-w-4xl mx-auto text-center">
+        <span class="inline-block px-4 py-2 bg-white text-teal-600 rounded-full text-sm font-medium mb-6 shadow">
+          <i class="fas fa-envelope mr-2"></i>Newsletter
+        </span>
+        <h2 class="text-4xl md:text-5xl font-black mb-6 text-gray-800">
+          Rejoignez notre <span class="gradient-text">communauté</span>
+        </h2>
+        <p class="text-xl text-gray-600 mb-10">
+          Recevez chaque semaine des cours exclusifs, des recettes healthy et des conseils bien-être.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center max-w-xl mx-auto">
+          <input type="email" placeholder="Votre email" 
+                 class="flex-1 bg-white border border-gray-200 rounded-full px-6 py-4 text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-teal-500 shadow-sm" />
+          <button class="btn-primary px-8 py-4 rounded-full font-medium">
+            <i class="fas fa-paper-plane mr-2"></i>S'inscrire
+          </button>
+        </div>
+        <p class="text-sm text-gray-500 mt-6">
+          <i class="fas fa-lock mr-1"></i>Vos données sont protégées. Désabonnement en un clic.
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative bg-gray-900 text-white overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none">
+        <div class="absolute inset-0 bg-gradient-to-t from-teal-500/10 to-transparent"></div>
+      </div>
+
+      <div class="relative z-10">
+        <div class="max-w-7xl mx-auto px-6 pt-20 pb-12">
+          <div class="grid lg:grid-cols-12 gap-12 mb-16">
+            <!-- Brand Section -->
+            <div class="lg:col-span-4">
+              <a href="/" class="inline-flex items-center text-3xl font-black mb-6 group">
+                <i class="fas fa-spa text-teal-400 mr-3 group-hover:animate-pulse"></i>
+                <span class="gradient-text">ZENFLOW</span>
+              </a>
+              <p class="text-gray-400 text-lg mb-6 leading-relaxed">
+                Votre partenaire bien-être pour une vie<br>
+                <span class="text-white font-medium">équilibrée et harmonieuse.</span>
+              </p>
+              <div class="flex gap-3">
+                <a href="#" class="group w-12 h-12 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-teal-500 transition-all duration-300">
+                  <i class="fab fa-instagram text-xl text-gray-400 group-hover:text-white transition"></i>
+                </a>
+                <a href="#" class="group w-12 h-12 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-red-500 transition-all duration-300">
+                  <i class="fab fa-youtube text-xl text-gray-400 group-hover:text-white transition"></i>
+                </a>
+                <a href="#" class="group w-12 h-12 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-pink-500 transition-all duration-300">
+                  <i class="fab fa-tiktok text-xl text-gray-400 group-hover:text-white transition"></i>
+                </a>
+                <a href="#" class="group w-12 h-12 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-green-500 transition-all duration-300">
+                  <i class="fab fa-spotify text-xl text-gray-400 group-hover:text-white transition"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Links Sections -->
+            <div class="lg:col-span-8 grid sm:grid-cols-3 gap-8">
+              <!-- Pratiques -->
+              <div>
+                <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-6 flex items-center gap-2">
+                  <span class="w-8 h-0.5 bg-teal-400"></span>
+                  Pratiques
+                </h4>
+                <ul class="space-y-4">
+                  <li>
+                    <a href="/pages/yoga/index.html" class="text-gray-400 hover:text-teal-400 transition">Yoga</a>
+                  </li>
+                  <li>
+                    <a href="/pages/pilates/index.html" class="text-gray-400 hover:text-teal-400 transition">Pilates</a>
+                  </li>
+                  <li>
+                    <a href="/pages/recipes/index.html" class="text-gray-400 hover:text-teal-400 transition">Recettes</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-gray-400 hover:text-teal-400 transition">Méditation</a>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Ressources -->
+              <div>
+                <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-6 flex items-center gap-2">
+                  <span class="w-8 h-0.5 bg-teal-400"></span>
+                  Ressources
+                </h4>
+                <ul class="space-y-4">
+                  <li>
+                    <a href="/pages/blog.html" class="text-gray-400 hover:text-teal-400 transition">Blog</a>
+                  </li>
+                  <li>
+                    <a href="/pages/faq.html" class="text-gray-400 hover:text-teal-400 transition">FAQ</a>
+                  </li>
+                  <li>
+                    <a href="/pages/about.html" class="text-gray-400 hover:text-teal-400 transition">À propos</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-gray-400 hover:text-teal-400 transition">Guides gratuits</a>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Contact -->
+              <div>
+                <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-6 flex items-center gap-2">
+                  <span class="w-8 h-0.5 bg-teal-400"></span>
+                  Contact
+                </h4>
+                <ul class="space-y-4">
+                  <li>
+                    <a href="mailto:hello@zenflow.com" class="flex items-center gap-3 text-gray-400 hover:text-teal-400 transition">
+                      <i class="fas fa-envelope text-teal-400"></i>
+                      <span>hello@zenflow.com</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="flex items-center gap-3 text-gray-400 hover:text-teal-400 transition">
+                      <i class="fas fa-comments text-teal-400"></i>
+                      <span>Chat en ligne</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="flex items-center gap-3 text-gray-400 hover:text-teal-400 transition">
+                      <i class="fas fa-map-marker-alt text-teal-400"></i>
+                      <span>Paris, France</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-800">
+          <div class="max-w-7xl mx-auto px-6 py-6">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+              <p class="text-gray-500 text-sm">
+                &copy; 2024 ZENFLOW. Tous droits réservés.
+              </p>
+              <div class="flex items-center gap-6 text-sm">
+                <a href="#" class="text-gray-500 hover:text-teal-400 transition">Mentions légales</a>
+                <a href="#" class="text-gray-500 hover:text-teal-400 transition">Confidentialité</a>
+                <a href="#" class="text-gray-500 hover:text-teal-400 transition">CGV</a>
+              </div>
+              <p class="text-gray-500 text-sm flex items-center gap-2">
+                Made with <i class="fas fa-heart text-pink-400"></i> and mindfulness
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/assets/js/main.js"></script>
+  </body>
+</html>

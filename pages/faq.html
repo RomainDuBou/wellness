@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <title>FAQ - ZENFLOW</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 bg-white shadow-sm" id="navbar">
+      <div class="max-w-7xl mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <a href="/" class="flex items-center group">
+            <div class="relative mr-3">
+              <div class="w-10 h-10 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-teal-500/30">
+                <i class="fas fa-spa text-white text-lg"></i>
+              </div>
+            </div>
+            <span class="text-2xl font-black tracking-tight">
+              <span class="text-gray-800">ZEN</span><span class="gradient-text">FLOW</span>
+            </span>
+          </a>
+          <div class="hidden md:flex items-center space-x-8">
+            <a href="/" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Accueil</a>
+            <a href="/pages/yoga/index.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Yoga</a>
+            <a href="/pages/pilates/index.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Pilates</a>
+            <a href="/pages/recipes/index.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Recettes</a>
+            <a href="/pages/blog.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Blog</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-16 bg-gradient-to-br from-teal-50 via-white to-emerald-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12 fade-in-up">
+          <span class="inline-block px-4 py-2 bg-teal-100 text-teal-700 rounded-full text-sm font-medium mb-4">
+            <i class="fas fa-question-circle mr-2"></i>Centre d'aide
+          </span>
+          <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mb-6">
+            Questions <span class="gradient-text">fréquentes</span>
+          </h1>
+          <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            Trouvez rapidement les réponses à vos questions les plus courantes.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16">
+      <div class="max-w-3xl mx-auto px-6">
+        <!-- Category: Général -->
+        <div class="mb-12">
+          <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+            <span class="w-10 h-10 bg-teal-100 rounded-lg flex items-center justify-center mr-3">
+              <i class="fas fa-info-circle text-teal-500"></i>
+            </span>
+            Général
+          </h2>
+          
+          <div id="faq-container" class="space-y-4">
+            <!-- FAQ Item 1 -->
+            <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+              <button class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                <span class="font-semibold text-gray-800">ZENFLOW est-il gratuit ?</span>
+                <i class="faq-icon fas fa-chevron-down text-teal-500 transition-transform"></i>
+              </button>
+              <div class="faq-answer hidden px-6 pb-4">
+                <p class="text-gray-600">
+                  ZENFLOW propose un accès gratuit à de nombreux contenus : séances de yoga et pilates pour débutants, recettes sélectionnées et articles de blog. Un abonnement premium est disponible pour accéder à l'intégralité du catalogue avec plus de 400 séances et fonctionnalités avancées.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+              <button class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                <span class="font-semibold text-gray-800">Comment créer un compte ?</span>
+                <i class="faq-icon fas fa-chevron-down text-teal-500 transition-transform"></i>
+              </button>
+              <div class="faq-answer hidden px-6 pb-4">
+                <p class="text-gray-600">
+                  Créez votre compte en quelques clics en cliquant sur "S'inscrire" en haut de la page. Vous pouvez vous inscrire avec votre email ou via Google/Apple. Aucune carte bancaire n'est requise pour l'inscription.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+              <button class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                <span class="font-semibold text-gray-800">Sur quels appareils puis-je utiliser ZENFLOW ?</span>
+                <i class="faq-icon fas fa-chevron-down text-teal-500 transition-transform"></i>
+              </button>
+              <div class="faq-answer hidden px-6 pb-4">
+                <p class="text-gray-600">
+                  ZENFLOW est accessible sur tous vos appareils : ordinateur, tablette et smartphone via votre navigateur web. Nous proposons également des applications iOS et Android pour une expérience optimale sur mobile.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Yoga & Pilates -->
+        <div class="mb-12">
+          <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+            <span class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center mr-3">
+              <i class="fas fa-om text-blue-500"></i>
+            </span>
+            Yoga & Pilates
+          </h2>
+          
+          <div class="space-y-4">
+            <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+              <button class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                <span class="font-semibold text-gray-800">Je suis débutant, par quoi commencer ?</span>
+                <i class="faq-icon fas fa-chevron-down text-blue-500 transition-transform"></i>
+              </button>
+              <div class="faq-answer hidden px-6 pb-4">
+                <p class="text-gray-600">
+                  Nous vous recommandons de commencer par nos programmes "Fondamentaux" disponibles pour le yoga et le pilates. Ces séances de 15-30 minutes sont spécialement conçues pour les débutants et vous apprendront les bases en douceur.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+              <button class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                <span class="font-semibold text-gray-800">De quel matériel ai-je besoin ?</span>
+                <i class="faq-icon fas fa-chevron-down text-blue-500 transition-transform"></i>
+              </button>
+              <div class="faq-answer hidden px-6 pb-4">
+                <p class="text-gray-600">
+                  Pour commencer, un simple tapis de yoga suffit. Pour certaines séances avancées, nous pouvons recommander des accessoires optionnels comme des blocs, une sangle ou un bolster. Ces besoins sont toujours indiqués dans la description de chaque séance.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+              <button class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                <span class="font-semibold text-gray-800">Quelle est la différence entre yoga et pilates ?</span>
+                <i class="faq-icon fas fa-chevron-down text-blue-500 transition-transform"></i>
+              </button>
+              <div class="faq-answer hidden px-6 pb-4">
+                <p class="text-gray-600">
+                  Le yoga est une pratique ancienne qui combine postures, respiration et méditation, visant l'équilibre corps-esprit. Le pilates est une méthode plus récente axée sur le renforcement du centre du corps (core), la posture et le contrôle des mouvements. Les deux sont complémentaires !
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+              <button class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                <span class="font-semibold text-gray-800">Combien de fois par semaine dois-je pratiquer ?</span>
+                <i class="faq-icon fas fa-chevron-down text-blue-500 transition-transform"></i>
+              </button>
+              <div class="faq-answer hidden px-6 pb-4">
+                <p class="text-gray-600">
+                  Pour des résultats optimaux, nous recommandons 3 à 4 séances par semaine. Cependant, même 10-15 minutes par jour peuvent faire une différence significative. L'important est la régularité plutôt que l'intensité.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Nutrition -->
+        <div class="mb-12">
+          <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+            <span class="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center mr-3">
+              <i class="fas fa-carrot text-orange-500"></i>
+            </span>
+            Nutrition & Recettes
+          </h2>
+          
+          <div class="space-y-4">
+            <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+              <button class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                <span class="font-semibold text-gray-800">Les recettes sont-elles adaptées aux régimes spécifiques ?</span>
+                <i class="faq-icon fas fa-chevron-down text-orange-500 transition-transform"></i>
+              </button>
+              <div class="faq-answer hidden px-6 pb-4">
+                <p class="text-gray-600">
+                  Oui ! Nos recettes sont étiquetées selon différents régimes : vegan, végétarien, sans gluten, etc. Utilisez les filtres sur la page des recettes pour trouver facilement celles qui correspondent à vos besoins alimentaires.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+              <button class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                <span class="font-semibold text-gray-800">Les informations nutritionnelles sont-elles fiables ?</span>
+                <i class="faq-icon fas fa-chevron-down text-orange-500 transition-transform"></i>
+              </button>
+              <div class="faq-answer hidden px-6 pb-4">
+                <p class="text-gray-600">
+                  Toutes nos recettes sont validées par notre équipe de nutritionnistes. Les valeurs nutritionnelles (calories, protéines, glucides, lipides, fibres) sont calculées avec précision pour chaque portion.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+              <button class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                <span class="font-semibold text-gray-800">Puis-je imprimer les recettes ?</span>
+                <i class="faq-icon fas fa-chevron-down text-orange-500 transition-transform"></i>
+              </button>
+              <div class="faq-answer hidden px-6 pb-4">
+                <p class="text-gray-600">
+                  Absolument ! Chaque page de recette dispose d'un bouton d'impression qui génère une version optimisée pour l'impression, avec les ingrédients et les instructions clairement formatés.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Compte & Abonnement -->
+        <div class="mb-12">
+          <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+            <span class="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center mr-3">
+              <i class="fas fa-user-circle text-purple-500"></i>
+            </span>
+            Compte & Abonnement
+          </h2>
+          
+          <div class="space-y-4">
+            <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+              <button class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                <span class="font-semibold text-gray-800">Comment annuler mon abonnement ?</span>
+                <i class="faq-icon fas fa-chevron-down text-purple-500 transition-transform"></i>
+              </button>
+              <div class="faq-answer hidden px-6 pb-4">
+                <p class="text-gray-600">
+                  Vous pouvez annuler votre abonnement à tout moment depuis les paramètres de votre compte. L'annulation prend effet à la fin de votre période de facturation en cours. Vous conservez l'accès jusqu'à cette date.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+              <button class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                <span class="font-semibold text-gray-800">Puis-je partager mon compte ?</span>
+                <i class="faq-icon fas fa-chevron-down text-purple-500 transition-transform"></i>
+              </button>
+              <div class="faq-answer hidden px-6 pb-4">
+                <p class="text-gray-600">
+                  Chaque compte est personnel et permet de suivre votre progression individuelle. Pour les familles, nous proposons un abonnement famille permettant jusqu'à 5 profils avec un seul paiement.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+              <button class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                <span class="font-semibold text-gray-800">Comment contacter le support ?</span>
+                <i class="faq-icon fas fa-chevron-down text-purple-500 transition-transform"></i>
+              </button>
+              <div class="faq-answer hidden px-6 pb-4">
+                <p class="text-gray-600">
+                  Notre équipe support est disponible par email à support@zenflow.com ou via le chat en direct disponible sur le site (du lundi au vendredi, 9h-18h). Nous répondons généralement sous 24h.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="py-16 bg-white">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <div class="bg-gradient-to-br from-teal-50 to-emerald-50 rounded-2xl p-12">
+          <div class="w-16 h-16 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-full flex items-center justify-center mx-auto mb-6">
+            <i class="fas fa-envelope text-white text-2xl"></i>
+          </div>
+          <h2 class="text-2xl font-bold text-gray-800 mb-4">
+            Vous n'avez pas trouvé votre réponse ?
+          </h2>
+          <p class="text-gray-600 mb-6">
+            Notre équipe est là pour vous aider. N'hésitez pas à nous contacter.
+          </p>
+          <a href="mailto:support@zenflow.com" class="btn-primary px-8 py-4 rounded-full inline-block">
+            <i class="fas fa-paper-plane mr-2"></i>Nous contacter
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="flex items-center mb-6 md:mb-0">
+            <div class="w-10 h-10 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-full flex items-center justify-center mr-3">
+              <i class="fas fa-spa text-white text-lg"></i>
+            </div>
+            <span class="text-2xl font-black">
+              <span class="text-white">ZEN</span><span class="text-teal-400">FLOW</span>
+            </span>
+          </div>
+          <div class="flex space-x-6">
+            <a href="#" class="text-gray-400 hover:text-teal-400 transition"><i class="fab fa-instagram text-xl"></i></a>
+            <a href="#" class="text-gray-400 hover:text-teal-400 transition"><i class="fab fa-youtube text-xl"></i></a>
+            <a href="#" class="text-gray-400 hover:text-teal-400 transition"><i class="fab fa-facebook text-xl"></i></a>
+          </div>
+        </div>
+        <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500 text-sm">
+          <p>&copy; 2024 ZENFLOW. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/assets/js/main.js"></script>
+  </body>
+</html>

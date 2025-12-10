@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <title>Recette - ZENFLOW</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 bg-white shadow-sm" id="navbar">
+      <div class="max-w-7xl mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <a href="/" class="flex items-center group">
+            <div class="relative mr-3">
+              <div class="w-10 h-10 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-teal-500/30">
+                <i class="fas fa-spa text-white text-lg"></i>
+              </div>
+            </div>
+            <span class="text-2xl font-black tracking-tight">
+              <span class="text-gray-800">ZEN</span><span class="gradient-text">FLOW</span>
+            </span>
+          </a>
+          <div class="hidden md:flex items-center space-x-8">
+            <a href="/" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Accueil</a>
+            <a href="/pages/yoga/index.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Yoga</a>
+            <a href="/pages/pilates/index.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Pilates</a>
+            <a href="/pages/recipes/index.html" class="text-orange-500 font-semibold text-sm">Recettes</a>
+            <a href="/pages/blog.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Blog</a>
+          </div>
+          <button id="menu-toggle" class="md:hidden text-orange-500 text-2xl">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Back Button -->
+    <div class="pt-24 pb-4 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <a href="/pages/recipes/index.html" class="inline-flex items-center text-orange-600 hover:text-orange-700 transition font-medium">
+          <i class="fas fa-arrow-left mr-2"></i>Retour aux recettes
+        </a>
+      </div>
+    </div>
+
+    <!-- Recipe Detail -->
+    <section class="py-8 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div id="recipe-detail">
+          <!-- Content loaded dynamically -->
+          <div class="text-center py-20">
+            <i class="fas fa-spinner fa-spin text-4xl text-orange-500 mb-4"></i>
+            <p class="text-gray-500">Chargement de la recette...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Recipes -->
+    <section class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-2xl font-bold text-gray-800 mb-8">
+          <i class="fas fa-utensils text-orange-500 mr-2"></i>Recettes similaires
+        </h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <a href="?id=recipe-1" class="card-light rounded-xl p-4 flex items-center gap-4 group">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=100&h=100&fit=crop" 
+                 class="w-20 h-20 rounded-lg object-cover" alt="Recipe" />
+            <div>
+              <h3 class="font-semibold text-gray-800 group-hover:text-orange-500 transition">Buddha Bowl Protéiné</h3>
+              <p class="text-sm text-gray-500">485 kcal • 45 min</p>
+            </div>
+          </a>
+          <a href="?id=recipe-5" class="card-light rounded-xl p-4 flex items-center gap-4 group">
+            <img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?w=100&h=100&fit=crop" 
+                 class="w-20 h-20 rounded-lg object-cover" alt="Recipe" />
+            <div>
+              <h3 class="font-semibold text-gray-800 group-hover:text-orange-500 transition">Salade Quinoa Méditerranéenne</h3>
+              <p class="text-sm text-gray-500">380 kcal • 35 min</p>
+            </div>
+          </a>
+          <a href="?id=recipe-10" class="card-light rounded-xl p-4 flex items-center gap-4 group">
+            <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=100&h=100&fit=crop" 
+                 class="w-20 h-20 rounded-lg object-cover" alt="Recipe" />
+            <div>
+              <h3 class="font-semibold text-gray-800 group-hover:text-orange-500 transition">Energy Balls Dattes Cacao</h3>
+              <p class="text-sm text-gray-500">95 kcal • 15 min</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Print Button -->
+    <div class="fixed bottom-6 right-6 print:hidden">
+      <button onclick="window.print()" class="w-14 h-14 bg-orange-500 text-white rounded-full shadow-lg hover:bg-orange-600 transition-colors flex items-center justify-center">
+        <i class="fas fa-print text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 print:hidden">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="flex items-center mb-6 md:mb-0">
+            <div class="w-10 h-10 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-full flex items-center justify-center mr-3">
+              <i class="fas fa-spa text-white text-lg"></i>
+            </div>
+            <span class="text-2xl font-black">
+              <span class="text-white">ZEN</span><span class="text-teal-400">FLOW</span>
+            </span>
+          </div>
+          <div class="flex space-x-6">
+            <a href="#" class="text-gray-400 hover:text-orange-400 transition"><i class="fab fa-instagram text-xl"></i></a>
+            <a href="#" class="text-gray-400 hover:text-orange-400 transition"><i class="fab fa-youtube text-xl"></i></a>
+            <a href="#" class="text-gray-400 hover:text-orange-400 transition"><i class="fab fa-pinterest text-xl"></i></a>
+          </div>
+        </div>
+        <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500 text-sm">
+          <p>&copy; 2024 ZENFLOW. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/assets/js/main.js"></script>
+  </body>
+</html>

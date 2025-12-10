@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <title>Recettes - ZENFLOW</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 bg-white shadow-sm" id="navbar">
+      <div class="max-w-7xl mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <a href="/" class="flex items-center group">
+            <div class="relative mr-3">
+              <div class="w-10 h-10 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-teal-500/30">
+                <i class="fas fa-spa text-white text-lg"></i>
+              </div>
+            </div>
+            <span class="text-2xl font-black tracking-tight">
+              <span class="text-gray-800">ZEN</span><span class="gradient-text">FLOW</span>
+            </span>
+          </a>
+          <div class="hidden md:flex items-center space-x-8">
+            <a href="/" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Accueil</a>
+            <a href="/pages/yoga/index.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Yoga</a>
+            <a href="/pages/pilates/index.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Pilates</a>
+            <a href="/pages/recipes/index.html" class="text-orange-500 font-semibold text-sm">Recettes</a>
+            <a href="/pages/blog.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Blog</a>
+          </div>
+          <button id="menu-toggle" class="md:hidden text-orange-500 text-2xl">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+        <div class="px-6 py-4 space-y-3">
+          <a href="/" class="block text-gray-600 hover:text-teal-500">Accueil</a>
+          <a href="/pages/yoga/index.html" class="block text-gray-600 hover:text-teal-500">Yoga</a>
+          <a href="/pages/pilates/index.html" class="block text-gray-600 hover:text-teal-500">Pilates</a>
+          <a href="/pages/recipes/index.html" class="block text-orange-500 font-semibold">Recettes</a>
+          <a href="/pages/blog.html" class="block text-gray-600 hover:text-teal-500">Blog</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 bg-gradient-to-br from-orange-50 via-white to-pink-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12 fade-in-up">
+          <span class="inline-block px-4 py-2 bg-orange-100 text-orange-700 rounded-full text-sm font-medium mb-4">
+            <i class="fas fa-utensils mr-2"></i>Recettes Healthy
+          </span>
+          <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mb-6">
+            Cuisinez <span class="gradient-text-orange">sainement</span>
+          </h1>
+          <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            Plus de 200 recettes équilibrées et délicieuses. Du petit-déjeuner au dîner, trouvez l'inspiration pour une alimentation saine.
+          </p>
+        </div>
+
+        <!-- Search & Filters -->
+        <div class="bg-white rounded-2xl shadow-lg p-6 mb-12">
+          <div class="flex flex-col md:flex-row gap-4 items-center">
+            <!-- Search -->
+            <div class="flex-1 w-full">
+              <div class="relative">
+                <input 
+                  type="text" 
+                  id="search-input"
+                  placeholder="Rechercher une recette ou un ingrédient..." 
+                  class="w-full px-5 py-3 pl-12 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent"
+                />
+                <i class="fas fa-search absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+              </div>
+            </div>
+            
+            <!-- Category Filters -->
+            <div class="flex flex-wrap gap-2">
+              <button data-filter="all" class="filter-pill-orange active px-4 py-2 rounded-full text-sm font-medium transition-all">
+                Toutes
+              </button>
+              <button data-filter="Petit-déjeuner" class="filter-pill-orange px-4 py-2 rounded-full text-sm font-medium transition-all">
+                Petit-déjeuner
+              </button>
+              <button data-filter="Déjeuner" class="filter-pill-orange px-4 py-2 rounded-full text-sm font-medium transition-all">
+                Déjeuner
+              </button>
+              <button data-filter="Dîner" class="filter-pill-orange px-4 py-2 rounded-full text-sm font-medium transition-all">
+                Dîner
+              </button>
+              <button data-filter="Snack" class="filter-pill-orange px-4 py-2 rounded-full text-sm font-medium transition-all">
+                Snacks
+              </button>
+            </div>
+          </div>
+          
+          <!-- Diet Filters -->
+          <div class="mt-4 pt-4 border-t border-gray-100">
+            <p class="text-sm text-gray-500 mb-3">Filtrer par régime :</p>
+            <div class="flex flex-wrap gap-2">
+              <button data-filter="Vegan" class="filter-pill-orange px-3 py-1 rounded-full text-xs font-medium transition-all">
+                <i class="fas fa-leaf mr-1"></i>Vegan
+              </button>
+              <button data-filter="Végétarien" class="filter-pill-orange px-3 py-1 rounded-full text-xs font-medium transition-all">
+                <i class="fas fa-carrot mr-1"></i>Végétarien
+              </button>
+              <button data-filter="Sans gluten" class="filter-pill-orange px-3 py-1 rounded-full text-xs font-medium transition-all">
+                <i class="fas fa-wheat-awn-circle-exclamation mr-1"></i>Sans gluten
+              </button>
+              <button data-filter="Protéiné" class="filter-pill-orange px-3 py-1 rounded-full text-xs font-medium transition-all">
+                <i class="fas fa-dumbbell mr-1"></i>Protéiné
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recipes Grid -->
+    <section class="py-12 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div id="recipes-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Recipes will be loaded dynamically -->
+          <div class="col-span-full text-center py-12">
+            <i class="fas fa-spinner fa-spin text-4xl text-orange-500 mb-4"></i>
+            <p class="text-gray-500">Chargement des recettes...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nutrition Tips -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
+            Nos conseils <span class="gradient-text-orange">nutrition</span>
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Des astuces simples pour une alimentation équilibrée au quotidien
+          </p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-orange-50 rounded-2xl p-8 hover:shadow-lg transition-shadow">
+            <div class="w-14 h-14 bg-orange-500 rounded-xl flex items-center justify-center mb-6">
+              <i class="fas fa-seedling text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Privilégiez les aliments complets</h3>
+            <p class="text-gray-600">
+              Optez pour des céréales complètes, des légumes frais et des protéines maigres pour une alimentation riche en nutriments.
+            </p>
+          </div>
+          
+          <div class="bg-emerald-50 rounded-2xl p-8 hover:shadow-lg transition-shadow">
+            <div class="w-14 h-14 bg-emerald-500 rounded-xl flex items-center justify-center mb-6">
+              <i class="fas fa-droplet text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Restez bien hydraté</h3>
+            <p class="text-gray-600">
+              Buvez au moins 2 litres d'eau par jour. L'hydratation est essentielle pour la digestion et l'énergie.
+            </p>
+          </div>
+          
+          <div class="bg-pink-50 rounded-2xl p-8 hover:shadow-lg transition-shadow">
+            <div class="w-14 h-14 bg-pink-500 rounded-xl flex items-center justify-center mb-6">
+              <i class="fas fa-clock text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Mangez en pleine conscience</h3>
+            <p class="text-gray-600">
+              Prenez le temps de savourer vos repas, mâchez lentement et écoutez les signaux de satiété de votre corps.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">
+          Explorer par catégorie
+        </h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <a href="#" class="relative group overflow-hidden rounded-2xl">
+            <img src="https://images.unsplash.com/photo-1517673400267-0251440c45dc?w=400&h=300&fit=crop" 
+                 class="w-full h-48 object-cover transform group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+              <span class="text-white font-semibold text-lg">Petit-déjeuner</span>
+            </div>
+          </a>
+          <a href="#" class="relative group overflow-hidden rounded-2xl">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=300&fit=crop" 
+                 class="w-full h-48 object-cover transform group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+              <span class="text-white font-semibold text-lg">Bowls</span>
+            </div>
+          </a>
+          <a href="#" class="relative group overflow-hidden rounded-2xl">
+            <img src="https://images.unsplash.com/photo-1610970881699-44a5587cabec?w=400&h=300&fit=crop" 
+                 class="w-full h-48 object-cover transform group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+              <span class="text-white font-semibold text-lg">Smoothies</span>
+            </div>
+          </a>
+          <a href="#" class="relative group overflow-hidden rounded-2xl">
+            <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=400&h=300&fit=crop" 
+                 class="w-full h-48 object-cover transform group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+              <span class="text-white font-semibold text-lg">Snacks</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-orange-500 to-pink-500">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
+          Téléchargez notre livre de recettes gratuit
+        </h2>
+        <p class="text-white/90 text-lg mb-8">
+          50 recettes exclusives pour une alimentation saine et gourmande.
+        </p>
+        <a href="#" class="inline-block bg-white text-orange-600 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors shadow-lg">
+          <i class="fas fa-download mr-2"></i>Télécharger gratuitement
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="flex items-center mb-6 md:mb-0">
+            <div class="w-10 h-10 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-full flex items-center justify-center mr-3">
+              <i class="fas fa-spa text-white text-lg"></i>
+            </div>
+            <span class="text-2xl font-black">
+              <span class="text-white">ZEN</span><span class="text-teal-400">FLOW</span>
+            </span>
+          </div>
+          <div class="flex space-x-6">
+            <a href="#" class="text-gray-400 hover:text-orange-400 transition"><i class="fab fa-instagram text-xl"></i></a>
+            <a href="#" class="text-gray-400 hover:text-orange-400 transition"><i class="fab fa-youtube text-xl"></i></a>
+            <a href="#" class="text-gray-400 hover:text-orange-400 transition"><i class="fab fa-pinterest text-xl"></i></a>
+          </div>
+        </div>
+        <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500 text-sm">
+          <p>&copy; 2024 ZENFLOW. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/assets/js/main.js"></script>
+  </body>
+</html>

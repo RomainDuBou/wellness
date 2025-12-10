@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <title>Yoga - ZENFLOW</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 bg-white shadow-sm" id="navbar">
+      <div class="max-w-7xl mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <a href="/" class="flex items-center group">
+            <div class="relative mr-3">
+              <div class="w-10 h-10 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-teal-500/30">
+                <i class="fas fa-spa text-white text-lg"></i>
+              </div>
+            </div>
+            <span class="text-2xl font-black tracking-tight">
+              <span class="text-gray-800">ZEN</span><span class="gradient-text">FLOW</span>
+            </span>
+          </a>
+          <div class="hidden md:flex items-center space-x-8">
+            <a href="/" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Accueil</a>
+            <a href="/pages/yoga/index.html" class="text-teal-500 font-semibold text-sm">Yoga</a>
+            <a href="/pages/pilates/index.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Pilates</a>
+            <a href="/pages/recipes/index.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Recettes</a>
+            <a href="/pages/blog.html" class="text-gray-600 hover:text-teal-500 transition font-medium text-sm">Blog</a>
+          </div>
+          <button id="menu-toggle" class="md:hidden text-teal-500 text-2xl">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+        <div class="px-6 py-4 space-y-3">
+          <a href="/" class="block text-gray-600 hover:text-teal-500">Accueil</a>
+          <a href="/pages/yoga/index.html" class="block text-teal-500 font-semibold">Yoga</a>
+          <a href="/pages/pilates/index.html" class="block text-gray-600 hover:text-teal-500">Pilates</a>
+          <a href="/pages/recipes/index.html" class="block text-gray-600 hover:text-teal-500">Recettes</a>
+          <a href="/pages/blog.html" class="block text-gray-600 hover:text-teal-500">Blog</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 bg-gradient-to-br from-teal-50 via-white to-emerald-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12 fade-in-up">
+          <span class="inline-block px-4 py-2 bg-teal-100 text-teal-700 rounded-full text-sm font-medium mb-4">
+            <i class="fas fa-om mr-2"></i>Séances de Yoga
+          </span>
+          <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mb-6">
+            Trouvez votre <span class="gradient-text">pratique</span>
+          </h1>
+          <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            Plus de 120 séances de yoga pour tous les niveaux. Du Vinyasa dynamique au Yin relaxant, trouvez le style qui vous correspond.
+          </p>
+        </div>
+
+        <!-- Search & Filters -->
+        <div class="bg-white rounded-2xl shadow-lg p-6 mb-12">
+          <div class="flex flex-col md:flex-row gap-4 items-center">
+            <!-- Search -->
+            <div class="flex-1 w-full">
+              <div class="relative">
+                <input 
+                  type="text" 
+                  id="search-input"
+                  placeholder="Rechercher une séance..." 
+                  class="w-full px-5 py-3 pl-12 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent"
+                />
+                <i class="fas fa-search absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+              </div>
+            </div>
+            
+            <!-- Filters -->
+            <div class="flex flex-wrap gap-2">
+              <button data-filter="all" class="filter-pill active px-4 py-2 rounded-full text-sm font-medium transition-all">
+                Tous
+              </button>
+              <button data-filter="Débutant" class="filter-pill px-4 py-2 rounded-full text-sm font-medium transition-all">
+                Débutant
+              </button>
+              <button data-filter="Intermédiaire" class="filter-pill px-4 py-2 rounded-full text-sm font-medium transition-all">
+                Intermédiaire
+              </button>
+              <button data-filter="Avancé" class="filter-pill px-4 py-2 rounded-full text-sm font-medium transition-all">
+                Avancé
+              </button>
+            </div>
+          </div>
+          
+          <!-- Style Filters -->
+          <div class="mt-4 pt-4 border-t border-gray-100">
+            <p class="text-sm text-gray-500 mb-3">Filtrer par style :</p>
+            <div class="flex flex-wrap gap-2">
+              <button data-filter="Vinyasa" class="filter-pill px-3 py-1 rounded-full text-xs font-medium transition-all">
+                Vinyasa
+              </button>
+              <button data-filter="Hatha" class="filter-pill px-3 py-1 rounded-full text-xs font-medium transition-all">
+                Hatha
+              </button>
+              <button data-filter="Yin" class="filter-pill px-3 py-1 rounded-full text-xs font-medium transition-all">
+                Yin
+              </button>
+              <button data-filter="Power Yoga" class="filter-pill px-3 py-1 rounded-full text-xs font-medium transition-all">
+                Power Yoga
+              </button>
+              <button data-filter="Kundalini" class="filter-pill px-3 py-1 rounded-full text-xs font-medium transition-all">
+                Kundalini
+              </button>
+              <button data-filter="Restauratif" class="filter-pill px-3 py-1 rounded-full text-xs font-medium transition-all">
+                Restauratif
+              </button>
+              <button data-filter="Ashtanga" class="filter-pill px-3 py-1 rounded-full text-xs font-medium transition-all">
+                Ashtanga
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sessions Grid -->
+    <section class="py-12 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div id="yoga-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Sessions will be loaded dynamically -->
+          <div class="col-span-full text-center py-12">
+            <i class="fas fa-spinner fa-spin text-4xl text-teal-500 mb-4"></i>
+            <p class="text-gray-500">Chargement des séances...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
+            Les bienfaits du <span class="gradient-text">Yoga</span>
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Une pratique régulière transforme votre corps et votre esprit
+          </p>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="text-center p-6 rounded-2xl bg-teal-50 hover:bg-teal-100 transition-colors">
+            <div class="w-16 h-16 bg-teal-500 rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-heart text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Santé mentale</h3>
+            <p class="text-gray-600 text-sm">Réduit le stress, l'anxiété et améliore la concentration</p>
+          </div>
+          
+          <div class="text-center p-6 rounded-2xl bg-emerald-50 hover:bg-emerald-100 transition-colors">
+            <div class="w-16 h-16 bg-emerald-500 rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-person-running text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Flexibilité</h3>
+            <p class="text-gray-600 text-sm">Améliore la souplesse et la mobilité articulaire</p>
+          </div>
+          
+          <div class="text-center p-6 rounded-2xl bg-blue-50 hover:bg-blue-100 transition-colors">
+            <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-dumbbell text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Force</h3>
+            <p class="text-gray-600 text-sm">Renforce les muscles profonds et améliore la posture</p>
+          </div>
+          
+          <div class="text-center p-6 rounded-2xl bg-purple-50 hover:bg-purple-100 transition-colors">
+            <div class="w-16 h-16 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-moon text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Sommeil</h3>
+            <p class="text-gray-600 text-sm">Favorise un sommeil réparateur et une meilleure récupération</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-teal-500 to-emerald-500">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
+          Prêt à commencer votre voyage ?
+        </h2>
+        <p class="text-white/90 text-lg mb-8">
+          Rejoignez notre communauté de plus de 25 000 pratiquants et transformez votre vie.
+        </p>
+        <a href="#" class="inline-block bg-white text-teal-600 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors shadow-lg">
+          <i class="fas fa-play mr-2"></i>Commencer gratuitement
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="flex items-center mb-6 md:mb-0">
+            <div class="w-10 h-10 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-full flex items-center justify-center mr-3">
+              <i class="fas fa-spa text-white text-lg"></i>
+            </div>
+            <span class="text-2xl font-black">
+              <span class="text-white">ZEN</span><span class="text-teal-400">FLOW</span>
+            </span>
+          </div>
+          <div class="flex space-x-6">
+            <a href="#" class="text-gray-400 hover:text-teal-400 transition"><i class="fab fa-instagram text-xl"></i></a>
+            <a href="#" class="text-gray-400 hover:text-teal-400 transition"><i class="fab fa-youtube text-xl"></i></a>
+            <a href="#" class="text-gray-400 hover:text-teal-400 transition"><i class="fab fa-facebook text-xl"></i></a>
+            <a href="#" class="text-gray-400 hover:text-teal-400 transition"><i class="fab fa-tiktok text-xl"></i></a>
+          </div>
+        </div>
+        <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500 text-sm">
+          <p>&copy; 2024 ZENFLOW. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/assets/js/main.js"></script>
+  </body>
+</html>
