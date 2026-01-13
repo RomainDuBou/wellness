@@ -560,126 +560,91 @@ async function initRecipeDetail() {
 
 function renderRecipeDetail(recipe, container) {
   container.innerHTML = `
-    <div class="max-w-4xl mx-auto">
-      <!-- Hero Image -->
-      <div class="relative rounded-2xl overflow-hidden mb-8 shadow-2xl">
-        <img src="${recipe.thumbnail}" alt="${recipe.title}" class="w-full h-64 md:h-96 object-cover" />
-        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-        <div class="absolute bottom-6 left-6 right-6">
-          <div class="flex flex-wrap gap-2 mb-3">
-            <span class="px-3 py-1 bg-orange-500 text-white text-sm font-semibold rounded-full">
-              ${recipe.category}
-            </span>
-            ${recipe.diet ? `<span class="px-3 py-1 bg-emerald-500 text-white text-sm font-semibold rounded-full">${recipe.diet}</span>` : ''}
+    <div class="max-w-6xl mx-auto">
+      <!-- Compact Hero Section -->
+      <div class="bg-white rounded-2xl overflow-hidden mb-6 shadow-lg">
+        <div class="grid md:grid-cols-2 gap-0">
+          <!-- Image -->
+          <div class="relative h-48 md:h-64">
+            <img src="${recipe.thumbnail}" alt="${recipe.title}" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+            <div class="absolute top-4 left-4 flex gap-2">
+              <span class="px-3 py-1 bg-orange-500 text-white text-xs font-semibold rounded-full">
+                ${recipe.category}
+              </span>
+              ${recipe.diet ? `<span class="px-3 py-1 bg-emerald-500 text-white text-xs font-semibold rounded-full">${recipe.diet}</span>` : ''}
+            </div>
           </div>
-          <h1 class="text-3xl md:text-4xl font-bold text-white">${recipe.title}</h1>
-        </div>
-      </div>
-
-      <!-- Quick Info -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-        <div class="bg-white rounded-xl p-4 text-center shadow-lg">
-          <i class="fas fa-clock text-2xl text-orange-500 mb-2"></i>
-          <p class="text-sm text-gray-500">Préparation</p>
-          <p class="font-bold text-gray-800">${recipe.prepTime} min</p>
-        </div>
-        <div class="bg-white rounded-xl p-4 text-center shadow-lg">
-          <i class="fas fa-fire text-2xl text-orange-500 mb-2"></i>
-          <p class="text-sm text-gray-500">Cuisson</p>
-          <p class="font-bold text-gray-800">${recipe.cookTime} min</p>
-        </div>
-        <div class="bg-white rounded-xl p-4 text-center shadow-lg">
-          <i class="fas fa-users text-2xl text-orange-500 mb-2"></i>
-          <p class="text-sm text-gray-500">Portions</p>
-          <p class="font-bold text-gray-800">${recipe.servings}</p>
-        </div>
-        <div class="bg-white rounded-xl p-4 text-center shadow-lg">
-          <i class="fas fa-bolt text-2xl text-orange-500 mb-2"></i>
-          <p class="text-sm text-gray-500">Calories</p>
-          <p class="font-bold text-gray-800">${recipe.calories} kcal</p>
-        </div>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-8">
-        <!-- Ingredients -->
-        <div class="md:col-span-1">
-          <div class="bg-white rounded-2xl p-6 shadow-lg sticky top-24">
-            <h2 class="text-xl font-bold text-gray-800 mb-4">
-              <i class="fas fa-carrot text-orange-500 mr-2"></i>Ingrédients
-            </h2>
-            <ul class="space-y-3">
-              ${recipe.ingredients.map(ing => `
-                <li class="flex items-start gap-3">
-                  <input type="checkbox" class="ingredient-checkbox mt-1" />
-                  <span class="text-gray-600">${ing}</span>
-                </li>
-              `).join('')}
-            </ul>
-          </div>
-        </div>
-
-        <!-- Instructions -->
-        <div class="md:col-span-2">
-          <div class="bg-white rounded-2xl p-6 shadow-lg mb-8">
-            <h2 class="text-xl font-bold text-gray-800 mb-4">
-              <i class="fas fa-list-ol text-orange-500 mr-2"></i>Instructions
-            </h2>
-            <ol class="space-y-6">
-              ${recipe.instructions.map((step, index) => `
-                <li class="flex gap-4">
-                  <div class="w-8 h-8 bg-orange-500 text-white rounded-full flex items-center justify-center flex-shrink-0 font-bold">
-                    ${index + 1}
-                  </div>
-                  <p class="text-gray-600 pt-1">${step}</p>
-                </li>
-              `).join('')}
-            </ol>
-          </div>
-
-          <!-- Nutrition Facts -->
-          <div class="bg-white rounded-2xl p-6 shadow-lg">
-            <h2 class="text-xl font-bold text-gray-800 mb-4">
-              <i class="fas fa-chart-pie text-orange-500 mr-2"></i>Valeurs nutritionnelles
-            </h2>
-            <div class="grid grid-cols-2 gap-4">
-              <div class="p-4 bg-gray-50 rounded-xl">
-                <p class="text-sm text-gray-500">Protéines</p>
-                <p class="text-xl font-bold text-gray-800">${recipe.nutrition.protein}g</p>
+          
+          <!-- Info -->
+          <div class="p-6 flex flex-col justify-center">
+            <h1 class="text-2xl md:text-3xl font-bold text-gray-800 mb-4">${recipe.title}</h1>
+            <p class="text-gray-600 mb-4 text-sm">${recipe.description}</p>
+            
+            <!-- Quick Stats -->
+            <div class="grid grid-cols-2 gap-3">
+              <div class="flex items-center gap-2">
+                <i class="fas fa-clock text-orange-500"></i>
+                <span class="text-sm text-gray-600">${recipe.prepTime + recipe.cookTime} min</span>
               </div>
-              <div class="p-4 bg-gray-50 rounded-xl">
-                <p class="text-sm text-gray-500">Glucides</p>
-                <p class="text-xl font-bold text-gray-800">${recipe.nutrition.carbs}g</p>
+              <div class="flex items-center gap-2">
+                <i class="fas fa-users text-orange-500"></i>
+                <span class="text-sm text-gray-600">${recipe.servings} pers.</span>
               </div>
-              <div class="p-4 bg-gray-50 rounded-xl">
-                <p class="text-sm text-gray-500">Lipides</p>
-                <p class="text-xl font-bold text-gray-800">${recipe.nutrition.fat}g</p>
+              <div class="flex items-center gap-2">
+                <i class="fas fa-bolt text-orange-500"></i>
+                <span class="text-sm text-gray-600">${recipe.calories} kcal</span>
               </div>
-              <div class="p-4 bg-gray-50 rounded-xl">
-                <p class="text-sm text-gray-500">Fibres</p>
-                <p class="text-xl font-bold text-gray-800">${recipe.nutrition.fiber}g</p>
+              <div class="flex items-center gap-2">
+                <i class="fas fa-fire text-orange-500"></i>
+                <span class="text-sm text-gray-600">${recipe.cookTime > 0 ? recipe.cookTime + ' min cuisson' : 'Sans cuisson'}</span>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      ${recipe.video ? `
-        <!-- Video -->
-        <div class="mt-8 bg-white rounded-2xl p-6 shadow-lg">
-          <h2 class="text-xl font-bold text-gray-800 mb-4">
-            <i class="fas fa-video text-orange-500 mr-2"></i>Vidéo de la recette
-          </h2>
-          <div class="video-container rounded-xl overflow-hidden">
-            <iframe 
-              src="${recipe.video}" 
-              title="${recipe.title}"
-              frameborder="0" 
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-              allowfullscreen
-            ></iframe>
+      <!-- Main Content -->
+      <div class="grid lg:grid-cols-4 gap-6">
+        <!-- Ingredients -->
+        <div class="lg:col-span-1">
+          <div class="bg-white rounded-xl p-5 shadow-lg sticky top-24">
+            <h2 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+              <i class="fas fa-carrot text-orange-500 mr-2"></i>Ingrédients
+            </h2>
+            <ul class="space-y-2">
+              ${recipe.ingredients.map(ing => `
+                <li class="flex items-start gap-2">
+                  <input type="checkbox" class="ingredient-checkbox mt-1 text-orange-500" />
+                  <span class="text-gray-600 text-sm leading-relaxed">${ing}</span>
+                </li>
+              `).join('')}
+            </ul>
           </div>
         </div>
-      ` : ''}
+
+        <!-- Instructions & Nutrition -->
+        <div class="lg:col-span-3">
+          <!-- Instructions -->
+          <div class="bg-white rounded-xl p-5 shadow-lg mb-6">
+            <h2 class="text-lg font-bold text-gray-800 mb-4 flex items-center">
+              <i class="fas fa-list-ol text-orange-500 mr-2"></i>Instructions
+            </h2>
+            <ol class="space-y-4">
+              ${recipe.instructions.map((step, index) => `
+                <li class="flex gap-3">
+                  <div class="w-7 h-7 bg-orange-500 text-white rounded-full flex items-center justify-center flex-shrink-0 font-bold text-sm">
+                    ${index + 1}
+                  </div>
+                  <p class="text-gray-600 text-sm leading-relaxed pt-1">${step}</p>
+                </li>
+              `).join('')}
+            </ol>
+          </div>
+
+        </div>
+      </div>
+
     </div>
   `;
 
