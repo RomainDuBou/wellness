@@ -1,5 +1,5 @@
 /**
- * ZENFLOW - Main JavaScript
+ * MyPilateClub - Main JavaScript
  * Yoga, Pilates & Nutrition Platform
  */
 
@@ -438,7 +438,7 @@ async function initSessionDetail() {
       return;
     }
 
-    document.title = `${session.title} - ZENFLOW`;
+    document.title = `${session.title} - MyPilateClub`;
     renderSessionDetail(session, container, type);
   } catch (error) {
     console.error("Error loading session:", error);
@@ -550,7 +550,7 @@ async function initRecipeDetail() {
       return;
     }
 
-    document.title = `${recipe.title} - ZENFLOW`;
+    document.title = `${recipe.title} - MyPilateClub`;
     renderRecipeDetail(recipe, container);
   } catch (error) {
     console.error("Error loading recipe:", error);
